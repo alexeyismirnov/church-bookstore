@@ -536,7 +536,7 @@ export default function ProductDetailClient({
 
             {/* Product Variants or Single Product Row */}
             {book.isParent && book.variants && book.variants.length > 0 ? (
-              /* Multiple Variants: stack on phone, 3-col from sm */}
+              /* Multiple Variants: stack until lg (tablet half-column is too narrow) */
               <div className="space-y-3 min-w-0">
                 {[...book.variants].sort((a, b) => {
                   // Use the language-agnostic book_type field instead of regex on
