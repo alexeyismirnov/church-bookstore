@@ -1,8 +1,12 @@
+'use client';
+
 import { Phone, Mail, MapPin, Download } from 'lucide-react';
 import FooterSiteNav from './FooterSiteNav';
+import { useTranslations } from '../i18n/LanguageContext';
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
+  const t = useTranslations('footer');
 
   return (
     <footer className="bg-burgundy text-parchment border-t-2 border-gold/30">
@@ -25,7 +29,7 @@ export default function Footer() {
             </div>
             <span className="flex items-center gap-1.5">
               <MapPin className="w-3.5 h-3.5 text-gold flex-shrink-0" />
-              <span className="text-white/90">12/F, Lee Fung Commercial Building, 32-36 Des Voeux Rd W, Sheung Wan, Hong Kong</span>
+              <span className="text-white/90">{t('storeAddress')}</span>
             </span>
           </div>
           </div>

@@ -8,7 +8,7 @@ import LocalizedLink from '../../../components/LocalizedLink';
 import Breadcrumbs from '../../../components/Breadcrumbs';
 import ProductGrid from '../../../components/ProductGrid';
 import ProductImage from '../../../components/ProductImage';
-import { Download, FileText, BookOpen, Package, Monitor, ShoppingCart, Check } from 'lucide-react';
+import { FileText, BookOpen, Package, Monitor, ShoppingCart, Check } from 'lucide-react';
 import { getProductById, getProductReviews, oscarProductToBook, parseVariantPrice, getMyBooks } from '../../../lib/api';
 import ProductReviewsSection from '../../../components/ProductReviewsSection';
 import { useAuth } from '../../../lib/AuthContext';
@@ -126,19 +126,19 @@ function DownloadButtons({ book, isPurchased }: { book: Book; isPurchased?: bool
     );
   }
 
-  // Unknown source with preview URL: show generic download button
-  if (book.previewUrl) {
+  // Preview-only (no download URL): never label as Download — looks free
+  if (book.previewUrl && !book.downloadUrl) {
     return (
       <div className="flex flex-col gap-3 pt-4 border-t">
-        <span className="text-sm text-gray-500 font-medium">{t('download')}</span>
+        <span className="text-sm text-gray-500 font-medium">{t('digitalVersion')}</span>
         <a
           href={book.previewUrl}
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center justify-center gap-2 px-6 py-3 border-2 border-burgundy text-burgundy rounded-lg font-medium hover:bg-burgundy hover:text-parchment-light transition-colors duration-200 active:scale-95 transform"
         >
-          <Download className="w-4 h-4" />
-          <span>{t('download')}</span>
+          <BookOpen className="w-4 h-4" />
+          <span>{t('previewPdf')}</span>
         </a>
       </div>
     );

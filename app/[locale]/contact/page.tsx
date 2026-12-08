@@ -94,7 +94,7 @@ export default function ContactPage() {
     {
       icon: MapPin,
       title: t('address'),
-      details: ['12/F, Lee Fung Commercial Building,', '32-36 Des Voeux Rd W, Sheung Wan,', 'Hong Kong'],
+      details: [t('storeAddress')],
     },
   ];
 

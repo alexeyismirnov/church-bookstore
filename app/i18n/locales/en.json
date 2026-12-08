@@ -56,9 +56,6 @@
       "subtitle": "Books in Chinese (Simplified and Traditional characters), English, and Russian.",
       "cta": "Browse Catalog",
       "bookstore": "Orthodox Christian Bookstore",
-      "statBooks": "Books Available",
-      "statOrders": "Orders Shipped",
-      "statReaders": "Happy Readers",
       "since": "Our bookshop has been shipping orders worldwide since {{year}}."
     },
     "featured": {
@@ -70,7 +67,7 @@
       "title": "Browse by Category",
       "booksDesc": "Theology, lives of saints, liturgical texts, church history, and more — our full collection of printed and digital Orthodox Christian literature.",
       "audiovideoDesc": "Audio CDs of Orthodox liturgical music and choral works, plus the film \"Faith of Saints\" — multimedia resources for spiritual enrichment.",
-      "churchSuppliesDesc": "Hand-painted icons and frankincense for your home or parish — sacred items to support Orthodox worship and prayer life.",
+      "churchSuppliesDesc": "Icons and frankincense for your home or parish — sacred items to support Orthodox worship and prayer life.",
       "defaultDesc": "Browse our collection of {name}."
     },
     "features": {
@@ -396,6 +393,7 @@
     "phone": "Phone",
     "social": "Social",
     "address": "Address",
+    "storeAddress": "12/F, Lee Fung Commercial Building, 32-36 Des Voeux Rd W, Sheung Wan, Hong Kong",
     "formDescription": "Have a question about an order, a book recommendation, or just want to say hello? Fill out the form below and we'll get back to you as soon as possible.",
     "faq": {
       "title": "Frequently Asked Questions",
@@ -419,7 +417,8 @@
     "contact": "Contact",
     "privacy": "Privacy Policy",
     "terms": "Terms of Service",
-    "copyright": "© {year} Orthodox Bookstore. All rights reserved."
+    "copyright": "© {year} Orthodox Bookstore. All rights reserved.",
+    "storeAddress": "12/F, Lee Fung Commercial Building, 32-36 Des Voeux Rd W, Sheung Wan, Hong Kong"
   },
   "errors": {
     "notFound": "Page Not Found",

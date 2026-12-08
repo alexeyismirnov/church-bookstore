@@ -7,7 +7,8 @@ import { useState, useRef, useEffect } from 'react';
 import { useRouter } from 'next/navigation';
 import LocalizedLink from './LocalizedLink';
 import { useLocalizedPath } from '../i18n/useLocalizedPath';
-import { Search, User, ShoppingCart, Menu, X, Heart, LogOut, User as UserIcon, BookOpen, ReceiptText } from 'lucide-react';
+import { useLocalizedRouter } from '../i18n/useLocalizedRouter';
+import { Search, User, ShoppingCart, Menu, X, LogOut, User as UserIcon, BookOpen, ReceiptText } from 'lucide-react';
 import LanguageSwitcher from './LanguageSwitcher';
 import CurrencySelector from './CurrencySelector';
 import { useTranslations } from '../i18n/LanguageContext';
@@ -17,14 +18,26 @@ import { useLocalCart } from '../lib/localCart';
 export default function Header() {
   const router = useRouter();
   const localizedPath = useLocalizedPath();
+  const localizedRouter = useLocalizedRouter();
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isDropdownOpen, setIsDropdownOpen] = useState(false);
+  const [searchQuery, setSearchQuery] = useState('');
   const dropdownRef = useRef<HTMLDivElement>(null);
   const { totalItems } = useLocalCart();
   
   // Get translations for navigation
   const t = useTranslations('nav');
+  const tCommon = useTranslations('common');
+  const tCatalog = useTranslations('catalog');
   const { isAuthenticated, user, logout } = useAuth();
+
+  const handleSearch = (e: React.FormEvent) => {
+    e.preventDefault();
+    const q = searchQuery.trim();
+    if (!q) return;
+    setIsMenuOpen(false);
+    localizedRouter.push('/catalog', `q=${encodeURIComponent(q)}`);
+  };
 
   const navLinks = [
     { href: '/catalog', label: t('catalog') },
@@ -69,7 +82,7 @@ export default function Header() {
           </LocalizedLink>
 
           {/* Desktop Navigation */}
-          <nav className="hidden md:flex items-center gap-8">
+          <nav className="hidden md:flex items-center gap-6 lg:gap-8">
             {navLinks.map((link) => (
               <LocalizedLink
                 key={link.href}
@@ -80,6 +93,34 @@ export default function Header() {
               </LocalizedLink>
             ))}
           </nav>
+
+          {/* Desktop search → /catalog?q= */}
+          <form
+            onSubmit={handleSearch}
+            className="hidden md:flex items-center gap-2 flex-1 max-w-sm mx-4"
+            role="search"
+          >
+            <label htmlFor="header-search" className="sr-only">
+              {tCommon('search')}
+            </label>
+            <div className="relative flex-grow min-w-0">
+              <Search className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-ink-muted" aria-hidden="true" />
+              <input
+                id="header-search"
+                type="search"
+                value={searchQuery}
+                onChange={(e) => setSearchQuery(e.target.value)}
+                placeholder={tCatalog('hero.searchPlaceholder')}
+                className="w-full pl-9 pr-3 py-2 text-sm rounded-lg bg-parchment-light border border-parchment-dark/40 text-ink placeholder:text-ink-muted focus:outline-none focus:ring-2 focus:ring-burgundy focus:border-burgundy"
+              />
+            </div>
+            <button
+              type="submit"
+              className="shrink-0 px-3 py-2 rounded-lg bg-gold text-ink text-sm font-medium hover:bg-gold-light transition-colors"
+            >
+              {tCommon('search')}
+            </button>
+          </form>
 
           {/* Right Side Icons */}
           <div className="flex items-center gap-2 md:gap-4">
@@ -186,6 +227,30 @@ export default function Header() {
       {isMenuOpen && (
         <div className="md:hidden bg-parchment-light border-t">
           <nav className="flex flex-col py-4">
+            <form onSubmit={handleSearch} className="px-4 pb-3" role="search">
+              <label htmlFor="header-search-mobile" className="sr-only">
+                {tCommon('search')}
+              </label>
+              <div className="flex gap-2">
+                <div className="relative flex-grow">
+                  <Search className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-ink-muted" />
+                  <input
+                    id="header-search-mobile"
+                    type="search"
+                    value={searchQuery}
+                    onChange={(e) => setSearchQuery(e.target.value)}
+                    placeholder={tCatalog('hero.searchPlaceholder')}
+                    className="w-full pl-9 pr-3 py-2.5 text-sm rounded-lg bg-white border border-parchment-dark/40 text-ink placeholder:text-ink-muted focus:outline-none focus:ring-2 focus:ring-burgundy focus:border-burgundy"
+                  />
+                </div>
+                <button
+                  type="submit"
+                  className="px-4 py-2.5 rounded-lg bg-gold text-ink font-medium text-sm hover:bg-gold-light transition-colors"
+                >
+                  {tCommon('search')}
+                </button>
+              </div>
+            </form>
             {navLinks.map((link) => (
               <LocalizedLink
                 key={link.href}

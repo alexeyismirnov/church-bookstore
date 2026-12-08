@@ -18,11 +18,12 @@ interface HeroProps {
 export default function Hero({ book }: HeroProps) {
   const t = useTranslations('homepage.hero');
   const [isImageLoading, setIsImageLoading] = useState(true);
+  const productPath = book ? buildProductPath(book) : null;
 
   return (
     <section className="relative bg-gradient-to-br from-parchment to-parchment-dark overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
-        <div className="grid gap-8 md:gap-0 items-center md:grid-cols-[3fr_2fr]">
+        <div className={`grid gap-8 md:gap-0 items-center ${book ? 'md:grid-cols-[3fr_2fr]' : ''}`}>
           {/* Content */}
           <div className="space-y-6">
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold font-display text-ink leading-tight">
@@ -41,22 +42,6 @@ export default function Hero({ book }: HeroProps) {
                 <ArrowRight className="w-5 h-5" />
               </LocalizedLink>
             </div>
-            
-            {/* Stats */}
-            <div className="flex gap-8 pt-6 border-t border-parchment-dark/30">
-              <div>
-                <p className="text-3xl font-bold text-gold">100+</p>
-                <p className="text-sm text-ink-muted">{t('statBooks')}</p>
-              </div>
-              <div>
-                <p className="text-3xl font-bold text-gold">500+</p>
-                <p className="text-sm text-ink-muted">{t('statOrders')}</p>
-              </div>
-              <div>
-                <p className="text-3xl font-bold text-gold">1500+</p>
-                <p className="text-sm text-ink-muted">{t('statReaders')}</p>
-              </div>
-            </div>
             <p className="text-base text-ink-muted">
               {t('since').split('{{year}}').map((part, i, arr) => (
                 <span key={i}>
@@ -69,40 +54,42 @@ export default function Hero({ book }: HeroProps) {
             </p>
           </div>
 
-          {/* Image */}
-          <div className="relative hidden md:block h-[600px] -mr-4 sm:-mr-6 lg:-mr-8">
-            {book && (
-              <>
-                <div className="relative z-10 h-full flex items-center justify-end">
-                  {/* Loading Spinner */}
-                  {isImageLoading && (
-                    <div className="absolute inset-0 flex items-center justify-center z-20">
-                      <div className="w-16 h-16 relative">
-                        <div className="absolute inset-0 rounded-full border-4 border-burgundy/20" />
-                        <div className="absolute inset-0 rounded-full border-4 border-transparent border-t-burgundy animate-spin" />
-                      </div>
+          {/* Featured cover — proof object on every breakpoint */}
+          {book && productPath && (
+            <div className="relative md:h-[600px] md:-mr-4 lg:-mr-8">
+              <div className="relative z-10 h-full flex flex-col items-center md:items-end justify-center gap-3">
+                {isImageLoading && (
+                  <div className="absolute inset-0 flex items-center justify-center z-20">
+                    <div className="w-12 h-12 md:w-16 md:h-16 relative">
+                      <div className="absolute inset-0 rounded-full border-4 border-burgundy/20" />
+                      <div className="absolute inset-0 rounded-full border-4 border-transparent border-t-burgundy animate-spin" />
                     </div>
-                  )}
-                  <LocalizedLink href={buildProductPath(book)} className="flex h-full relative">
-                    <ProductImage
-                      src={book.coverImage}
-                      alt={book.title}
-                      width={400}
-                      height={600}
-                      priority
-                      onLoad={() => setIsImageLoading(false)}
-                      className={`block h-full w-auto rounded-2xl shadow-2xl transform rotate-3 hover:rotate-0 transition-all duration-500 ${
-                        isImageLoading ? 'opacity-0' : 'opacity-100'
-                      }`}
-                    />
-                  </LocalizedLink>
-                </div>
-                {/* Decorative Elements */}
-                <div className="absolute top-10 right-10 w-32 h-32 bg-burgundy/10 rounded-full blur-3xl" />
-                <div className="absolute bottom-10 left-10 w-40 h-40 bg-gold/10 rounded-full blur-3xl" />
-              </>
-            )}
-          </div>
+                  </div>
+                )}
+                <LocalizedLink href={productPath} className="relative flex h-[280px] md:h-[520px]">
+                  <ProductImage
+                    src={book.coverImage}
+                    alt={book.title}
+                    width={400}
+                    height={600}
+                    priority
+                    onLoad={() => setIsImageLoading(false)}
+                    className={`block h-full w-auto rounded-2xl shadow-2xl transform rotate-1 md:rotate-3 hover:rotate-0 transition-all duration-500 ${
+                      isImageLoading ? 'opacity-0' : 'opacity-100'
+                    }`}
+                  />
+                </LocalizedLink>
+                <LocalizedLink
+                  href={productPath}
+                  className="max-w-[14rem] md:max-w-[16rem] text-center md:text-right font-display text-base md:text-lg font-semibold text-ink hover:text-burgundy transition-colors"
+                >
+                  {book.title}
+                </LocalizedLink>
+              </div>
+              <div className="absolute top-10 right-10 w-32 h-32 bg-burgundy/10 rounded-full blur-3xl pointer-events-none" />
+              <div className="absolute bottom-10 left-10 w-40 h-40 bg-gold/10 rounded-full blur-3xl pointer-events-none" />
+            </div>
+          )}
         </div>
       </div>
     </section>

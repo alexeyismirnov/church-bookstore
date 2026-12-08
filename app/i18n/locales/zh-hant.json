@@ -56,9 +56,6 @@
       "subtitle": "我們提供種類豐富的簡體中文、正體中文、俄文、英文的圖書。",
       "cta": "瀏覽目錄",
       "bookstore": "正教圖書書店",
-      "statBooks": "可用書籍",
-      "statOrders": "已發貨訂單",
-      "statReaders": "滿意讀者",
       "since": "自{{year}}年以來，我們的書店已向全球發貨。"
     },
     "featured": {
@@ -70,7 +67,7 @@
       "title": "瀏覽分類",
       "booksDesc": "神學著作、聖人傳記、禮儀經文、教會歷史等——我們完整的東正教基督教印刷和電子文獻收藏。",
       "audiovideoDesc": "東正教禮儀音樂和合唱作品的音頻CD，以及電影《聖徒的信仰》——豐富靈性生活的多媒體資源。",
-      "churchSuppliesDesc": "手繪聖像和乳香，適用於家庭或教堂——支持東正教崇拜和祈禱生活的神聖物品。",
+      "churchSuppliesDesc": "聖像和乳香，適用於家庭或教堂——支持東正教崇拜和祈禱生活的神聖物品。",
       "defaultDesc": "瀏覽我們的{name}系列。"
     },
     "features": {
@@ -396,6 +393,7 @@
     "phone": "電話",
     "social": "社交媒體",
     "address": "地址",
+    "storeAddress": "上環德輔道西32-36號利豐商業大廈12樓",
     "formDescription": "有訂單問題、需要書籍推薦，或者只是想打個招呼？請填寫下面的表格，我們會盡快回覆您。",
     "faq": {
       "title": "常見問題",
@@ -419,7 +417,8 @@
     "contact": "聯絡",
     "privacy": "隱私政策",
     "terms": "服務條款",
-    "copyright": "© {year} 東正教書局。保留所有權利。"
+    "copyright": "© {year} 東正教書局。保留所有權利。",
+    "storeAddress": "上環德輔道西32-36號利豐商業大廈12樓"
   },
   "errors": {
     "notFound": "頁面未找到",
