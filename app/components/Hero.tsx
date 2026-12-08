@@ -33,7 +33,37 @@ export default function Hero({ book }: HeroProps) {
             <p className="text-lg text-ink-light max-w-lg">
               {t('subtitle')}
             </p>
-            <div className="flex flex-wrap gap-4 pt-4">
+
+            {/* Shelf pick — upright cover + title in the copy column */}
+            {book && productPath && (
+              <LocalizedLink
+                href={productPath}
+                className="flex items-center gap-4 max-w-lg group rounded-xl p-2 -mx-2 hover:bg-parchment-dark/20 transition-colors"
+              >
+                <ProductImage
+                  src={book.coverImage}
+                  alt=""
+                  width={80}
+                  height={120}
+                  priority
+                  className="h-24 w-auto rounded-lg shadow-md shrink-0"
+                />
+                <div className="min-w-0 space-y-1">
+                  <p className="text-xs font-medium uppercase tracking-wide text-ink-muted">
+                    {t('featured')}
+                  </p>
+                  <p className="font-display text-lg font-semibold text-ink leading-snug group-hover:text-burgundy transition-colors">
+                    {book.title}
+                  </p>
+                  <span className="inline-flex items-center gap-1 text-sm font-medium text-burgundy">
+                    {t('viewBook')}
+                    <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5" />
+                  </span>
+                </div>
+              </LocalizedLink>
+            )}
+
+            <div className="flex flex-wrap gap-4 pt-2">
               <LocalizedLink
                 href="/catalog"
                 className="btn-burgundy inline-flex items-center gap-2"
@@ -54,19 +84,19 @@ export default function Hero({ book }: HeroProps) {
             </p>
           </div>
 
-          {/* Featured cover — proof object on every breakpoint */}
+          {/* Desktop cover — tilted art only; title lives in the shelf pick */}
           {book && productPath && (
-            <div className="relative md:h-[600px] md:-mr-4 lg:-mr-8">
-              <div className="relative z-10 h-full flex flex-col items-center md:items-end justify-center gap-3">
+            <div className="relative hidden md:block h-[600px] md:-mr-4 lg:-mr-8">
+              <div className="relative z-10 h-full flex items-center justify-end">
                 {isImageLoading && (
                   <div className="absolute inset-0 flex items-center justify-center z-20">
-                    <div className="w-12 h-12 md:w-16 md:h-16 relative">
+                    <div className="w-16 h-16 relative">
                       <div className="absolute inset-0 rounded-full border-4 border-burgundy/20" />
                       <div className="absolute inset-0 rounded-full border-4 border-transparent border-t-burgundy animate-spin" />
                     </div>
                   </div>
                 )}
-                <LocalizedLink href={productPath} className="relative flex h-[280px] md:h-[520px]">
+                <LocalizedLink href={productPath} className="relative flex h-[520px]">
                   <ProductImage
                     src={book.coverImage}
                     alt={book.title}
@@ -74,16 +104,10 @@ export default function Hero({ book }: HeroProps) {
                     height={600}
                     priority
                     onLoad={() => setIsImageLoading(false)}
-                    className={`block h-full w-auto rounded-2xl shadow-2xl transform rotate-1 md:rotate-3 hover:rotate-0 transition-all duration-500 ${
+                    className={`block h-full w-auto rounded-2xl shadow-2xl transform rotate-3 hover:rotate-0 transition-all duration-500 ${
                       isImageLoading ? 'opacity-0' : 'opacity-100'
                     }`}
                   />
-                </LocalizedLink>
-                <LocalizedLink
-                  href={productPath}
-                  className="max-w-[14rem] md:max-w-[16rem] text-center md:text-right font-display text-base md:text-lg font-semibold text-ink hover:text-burgundy transition-colors"
-                >
-                  {book.title}
                 </LocalizedLink>
               </div>
               <div className="absolute top-10 right-10 w-32 h-32 bg-burgundy/10 rounded-full blur-3xl pointer-events-none" />

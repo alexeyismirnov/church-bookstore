@@ -24,6 +24,7 @@
     "continueShopping": "繼續購物",
     "remove": "刪除",
     "close": "關閉",
+    "menu": "選單",
     "adding": "添加中...",
     "added": "已添加！",
     "edit": "編輯"
@@ -56,6 +57,8 @@
       "subtitle": "我們提供種類豐富的簡體中文、正體中文、俄文、英文的圖書。",
       "cta": "瀏覽目錄",
       "bookstore": "正教圖書書店",
+      "featured": "精選",
+      "viewBook": "查看圖書",
       "since": "自{{year}}年以來，我們的書店已向全球發貨。"
     },
     "featured": {

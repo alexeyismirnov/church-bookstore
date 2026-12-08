@@ -24,6 +24,7 @@
     "continueShopping": "Continue Shopping",
     "remove": "Remove",
     "close": "Close",
+    "menu": "Menu",
     "adding": "Adding...",
     "added": "Added!",
     "edit": "Edit"
@@ -56,6 +57,8 @@
       "subtitle": "Books in Chinese (Simplified and Traditional characters), English, and Russian.",
       "cta": "Browse Catalog",
       "bookstore": "Orthodox Christian Bookstore",
+      "featured": "Featured",
+      "viewBook": "View book",
       "since": "Our bookshop has been shipping orders worldwide since {{year}}."
     },
     "featured": {
