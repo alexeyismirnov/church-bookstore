@@ -108,13 +108,13 @@ export default function Header() {
                 className="w-full h-full object-contain"
               />
             </div>
-            <span className="hidden md:block text-lg font-bold text-ink">
+            <span className="hidden lg:block text-lg font-bold text-ink">
               {t('title')}
             </span>
           </LocalizedLink>
 
-          {/* Desktop Navigation */}
-          <nav className="hidden md:flex items-center gap-8">
+          {/* Desktop Navigation — lg+ only; tablet uses the menu */}
+          <nav className="hidden lg:flex items-center gap-8">
             {navLinks.map((link) => (
               <LocalizedLink
                 key={link.href}
@@ -127,7 +127,7 @@ export default function Header() {
           </nav>
 
           {/* Right Side Icons */}
-          <div className="flex items-center gap-1 sm:gap-2 md:gap-3">
+          <div className="flex items-center gap-1 sm:gap-2">
             {/* Search toggle → expands labeled field below */}
             <button
               type="button"
@@ -146,7 +146,7 @@ export default function Header() {
 
             {/* Language Switcher */}
             <div className="hidden sm:block">
-              <LanguageSwitcher />
+              <LanguageSwitcher compact />
             </div>
 
             {/* Currency Selector */}
@@ -167,7 +167,7 @@ export default function Header() {
                 >
                   <User className="w-5 h-5 text-ink" />
                   {user?.first_name && (
-                    <span className="text-sm text-ink">{user.first_name}</span>
+                    <span className="hidden xl:inline text-sm text-ink">{user.first_name}</span>
                   )}
                 </button>
 
@@ -231,10 +231,10 @@ export default function Header() {
               )}
             </LocalizedLink>
 
-            {/* Mobile Menu Button */}
+            {/* Tablet/phone menu */}
             <button
               type="button"
-              className="md:hidden p-2 hover:bg-parchment-dark/30 rounded-full transition-colors"
+              className="lg:hidden p-2 hover:bg-parchment-dark/30 rounded-full transition-colors"
               onClick={() => {
                 setIsMenuOpen(!isMenuOpen);
                 setIsSearchOpen(false);
@@ -291,9 +291,9 @@ export default function Header() {
         </div>
       )}
 
-      {/* Mobile Menu */}
+      {/* Tablet/phone menu */}
       {isMenuOpen && (
-        <div className="md:hidden bg-parchment-light border-t">
+        <div className="lg:hidden bg-parchment-light border-t">
           <nav className="flex flex-col py-4">
             {navLinks.map((link) => (
               <LocalizedLink

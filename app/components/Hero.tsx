@@ -23,9 +23,9 @@ export default function Hero({ book }: HeroProps) {
   return (
     <section className="relative bg-gradient-to-br from-parchment to-parchment-dark overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
-        <div className={`grid gap-8 md:gap-0 items-center ${book ? 'md:grid-cols-[3fr_2fr]' : ''}`}>
+        <div className={`grid gap-8 lg:gap-0 items-center ${book ? 'lg:grid-cols-[3fr_2fr]' : ''}`}>
           {/* Content */}
-          <div className="space-y-6">
+          <div className="relative z-10 space-y-6">
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold font-display text-ink leading-tight">
               {t('title')}
               <span className="block text-burgundy">{t('bookstore')}</span>
@@ -84,10 +84,10 @@ export default function Hero({ book }: HeroProps) {
             </p>
           </div>
 
-          {/* Desktop cover — tilted art only; title lives in the shelf pick */}
+          {/* Large tilted cover from lg up — tablet keeps shelf pick only */}
           {book && productPath && (
-            <div className="relative hidden md:block h-[600px] md:-mr-4 lg:-mr-8">
-              <div className="relative z-10 h-full flex items-center justify-end">
+            <div className="relative hidden lg:block h-[600px] -mr-8">
+              <div className="relative z-0 h-full flex items-center justify-end">
                 {isImageLoading && (
                   <div className="absolute inset-0 flex items-center justify-center z-20">
                     <div className="w-16 h-16 relative">
@@ -96,7 +96,7 @@ export default function Hero({ book }: HeroProps) {
                     </div>
                   </div>
                 )}
-                <LocalizedLink href={productPath} className="relative flex h-[520px]">
+                <LocalizedLink href={productPath} className="relative flex h-[520px] max-w-full">
                   <ProductImage
                     src={book.coverImage}
                     alt={book.title}
@@ -104,7 +104,7 @@ export default function Hero({ book }: HeroProps) {
                     height={600}
                     priority
                     onLoad={() => setIsImageLoading(false)}
-                    className={`block h-full w-auto rounded-2xl shadow-2xl transform rotate-3 hover:rotate-0 transition-all duration-500 ${
+                    className={`block h-full w-auto max-w-[min(100%,22rem)] object-contain rounded-2xl shadow-2xl transform rotate-3 hover:rotate-0 transition-all duration-500 ${
                       isImageLoading ? 'opacity-0' : 'opacity-100'
                     }`}
                   />

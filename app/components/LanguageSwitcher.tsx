@@ -8,7 +8,12 @@ import { replaceLocaleInPathname } from '../i18n/routing';
 import { useAuth } from '../lib/AuthContext';
 import { ChevronDown } from 'lucide-react';
 
-export default function LanguageSwitcher() {
+interface LanguageSwitcherProps {
+  /** Icon/flag only — use in the compact header bar */
+  compact?: boolean;
+}
+
+export default function LanguageSwitcher({ compact = false }: LanguageSwitcherProps) {
   const { locale } = useLanguage();
   const t = useTranslations('nav');
   const { isAuthenticated, updateProfile } = useAuth();
@@ -66,11 +71,15 @@ export default function LanguageSwitcher() {
     <div className="relative" ref={dropdownRef}>
       <button
         onClick={() => setIsOpen(!isOpen)}
-        className="flex items-center gap-2 px-3 py-2 text-dark hover:bg-white/10 rounded-md transition-colors"
-        aria-label="Select language"
+        className={`flex items-center gap-2 py-2 text-dark hover:bg-white/10 rounded-md transition-colors ${
+          compact ? 'px-2' : 'px-3'
+        }`}
+        aria-label={t('selectLanguage')}
       >
         <span className="text-lg">{languageFlags[locale]}</span>
-        <span className="hidden sm:inline text-sm font-medium">{languageNames[locale]}</span>
+        <span className={`text-sm font-medium ${compact ? 'hidden xl:inline' : 'inline'}`}>
+          {languageNames[locale]}
+        </span>
         <ChevronDown className={`w-4 h-4 transition-transform ${isOpen ? 'rotate-180' : ''}`} />
       </button>
 
