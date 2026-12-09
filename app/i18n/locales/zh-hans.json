@@ -223,24 +223,13 @@
       "phoneRequired": "电话号码为必填项"
     },
     "placeholders": {
-      "firstName": "张",
-      "lastName": "三",
-      "street": "主街123号",
-      "apartment": "4B室",
-      "building": "A座5楼",
-      "city": "旧金山",
-      "state": "加利福尼亚",
-      "zipCode": "94102",
-      "phone": "+1 (555) 123-4567",
-      "deliveryInstructions": "放在门口，按门铃等"
+      "firstName": "美玲",
+      "lastName": "陈",
+      "phone": "+852 2123 4567",
+      "deliveryInstructions": "交给大厦管理员、到达时致电等"
     },
     "shippingSection": {
       "address": "送货地址",
-      "streetAddress": "街道地址",
-      "apartment": "公寓、套房等",
-      "building": "楼名、楼层等",
-      "stateProvince": "省/市/自治区",
-      "zipCode": "邮政编码",
       "phone": "电话号码",
       "deliveryInstructions": "送货说明",
       "loadingOptions": "正在加载配送选项...",

@@ -1,5 +1,7 @@
+import { formatAddress } from '@piplup/libaddressinput';
 import countries from './countries.json';
 import type { ShippingAddress } from '../types';
+import { fromOscarShippingAddress } from './oscar-address-map';
 
 export interface ShippingAddressDisplay {
   name: string;
@@ -9,8 +11,8 @@ export interface ShippingAddressDisplay {
   notes?: string;
 }
 
-/** Build display lines for a shipping address, omitting empty fields. */
-export function getShippingAddressDisplay(address: ShippingAddress): ShippingAddressDisplay {
+/** Legacy line join when libaddressinput format is unavailable. */
+function fallbackAddressLines(address: ShippingAddress): string[] {
   const addressLines: string[] = [];
 
   if (address.line1?.trim()) addressLines.push(address.line1.trim());
@@ -22,6 +24,33 @@ export function getShippingAddressDisplay(address: ShippingAddress): ShippingAdd
     .filter(Boolean)
     .join(', ');
   if (cityStateZip) addressLines.push(cityStateZip);
+
+  return addressLines;
+}
+
+/** Build display lines for a shipping address, omitting empty fields. */
+export function getShippingAddressDisplay(
+  address: ShippingAddress
+): ShippingAddressDisplay {
+  let addressLines: string[] = [];
+
+  try {
+    const data = fromOscarShippingAddress(address);
+    const formatted = formatAddress({
+      ...data,
+      recipient: undefined,
+      organization: undefined,
+    });
+    addressLines = formatted
+      .map((line) => line.trim())
+      .filter((line) => line.length > 0);
+  } catch {
+    addressLines = [];
+  }
+
+  if (addressLines.length === 0) {
+    addressLines = fallbackAddressLines(address);
+  }
 
   const country =
     countries.find((c) => c.code === address.country)?.name || address.country;

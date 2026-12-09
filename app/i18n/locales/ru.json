@@ -223,24 +223,13 @@
       "phoneRequired": "Номер телефона обязателен"
     },
     "placeholders": {
-      "firstName": "Иван",
-      "lastName": "Иванов",
-      "street": "ул. Примерная, 123",
-      "apartment": "кв. 4Б",
-      "building": "Башня А, 5 этаж",
-      "city": "Москва",
-      "state": "Московская область",
-      "zipCode": "123456",
-      "phone": "+7 (555) 123-45-67",
-      "deliveryInstructions": "Оставить у двери, позвонить в дверь и т.д."
+      "firstName": "Мария",
+      "lastName": "Чэнь",
+      "phone": "+852 2123 4567",
+      "deliveryInstructions": "Оставить у консьержа, позвонить по прибытии и т.д."
     },
     "shippingSection": {
       "address": "Адрес доставки",
-      "streetAddress": "Улица и номер дома",
-      "apartment": "Квартира, офис и т.д.",
-      "building": "Название здания, этаж и т.д.",
-      "stateProvince": "Область / Регион",
-      "zipCode": "Почтовый индекс",
       "phone": "Номер телефона",
       "deliveryInstructions": "Инструкции по доставке",
       "loadingOptions": "Загрузка вариантов доставки...",

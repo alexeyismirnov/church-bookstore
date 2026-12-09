@@ -223,24 +223,13 @@
       "phoneRequired": "Phone number is required"
     },
     "placeholders": {
-      "firstName": "John",
-      "lastName": "Doe",
-      "street": "123 Main Street",
-      "apartment": "Apt 4B",
-      "building": "Tower A, 5th Floor",
-      "city": "San Francisco",
-      "state": "California",
-      "zipCode": "94102",
-      "phone": "+1 (555) 123-4567",
-      "deliveryInstructions": "Leave at door, ring doorbell, etc."
+      "firstName": "Mary",
+      "lastName": "Chen",
+      "phone": "+852 2123 4567",
+      "deliveryInstructions": "Leave with building concierge, call on arrival, etc."
     },
     "shippingSection": {
       "address": "Shipping Address",
-      "streetAddress": "Street Address",
-      "apartment": "Apartment, Suite, etc.",
-      "building": "Building Name, Floor, etc.",
-      "stateProvince": "State / Province / Region",
-      "zipCode": "ZIP / Postal Code",
       "phone": "Phone Number",
       "deliveryInstructions": "Delivery Instructions",
       "loadingOptions": "Loading shipping options...",
