@@ -358,6 +358,20 @@ export interface OscarAddress {
 }
 
 /**
+ * User address-book row from GET/POST /api/useraddresses/
+ */
+export interface OscarUserAddress extends OscarAddress {
+  id: number;
+  url?: string;
+  search_text?: string;
+  is_default_for_shipping?: boolean;
+  is_default_for_billing?: boolean;
+  num_orders_as_shipping_address?: number;
+  num_orders_as_billing_address?: number;
+  date_created?: string;
+}
+
+/**
  * Request payload for placing an order via Oscar checkout API
  * POST /api/checkout/
  */

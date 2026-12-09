@@ -225,7 +225,6 @@
     "placeholders": {
       "firstName": "Мария",
       "lastName": "Чэнь",
-      "phone": "+852 2123 4567",
       "deliveryInstructions": "Оставить у консьержа, позвонить по прибытии и т.д."
     },
     "shippingSection": {

@@ -10,6 +10,10 @@ import { useSearchParams } from 'next/navigation';
 import { useLocalizedRouter } from '../../i18n/useLocalizedRouter';
 import { ShippingAddress, ShippingMethod, Basket } from '../../types';
 import { getShippingMethods, placeOrder, getStoredToken } from '../../lib/api';
+import {
+  getDefaultShippingAddress,
+  markDefaultShippingAddress,
+} from '../../lib/user-address';
 import { useLocalCart, type SyncResult } from '../../lib/localCart';
 import { useAuth } from '../../lib/AuthContext';
 import { useCurrency } from '../../i18n/CurrencyContext';
@@ -113,6 +117,7 @@ function CheckoutContent() {
   // Require authentication for checkout
   const { user } = useAuth();
   const [authChecked, setAuthChecked] = useState(false);
+  const defaultAddressLoadedRef = useRef(false);
   useEffect(() => {
     if (!getStoredToken()) {
       router.replace('/login', 'redirect=/checkout');
@@ -280,6 +285,9 @@ function CheckoutContent() {
         });
 
         console.log('Order placed successfully after redirect:', order.number);
+        if (checkoutState.shippingAddress) {
+          void markDefaultShippingAddress(checkoutState.shippingAddress);
+        }
         sessionStorage.removeItem(CHECKOUT_STATE_KEY);
         clearCart();
         router.replace('/checkout/confirmation');
@@ -653,18 +661,41 @@ function CheckoutContent() {
     : 0;
   const total = subtotal + shipping;
 
+  // Prefill shipping form from Oscar address book when starting fresh
+  useEffect(() => {
+    if (!authChecked || !isShippingRequired || shippingAddress || defaultAddressLoadedRef.current) {
+      return;
+    }
+    // Wait until basket/step logic has settled so we know shipping is required
+    if (!isBasketLoaded || !isStepDetermined) return;
+    if (checkoutStep !== 'shipping') return;
+
+    let cancelled = false;
+    defaultAddressLoadedRef.current = true;
+
+    (async () => {
+      const saved = await getDefaultShippingAddress();
+      if (cancelled || !saved) return;
+      setShippingAddress((current) => current ?? saved);
+    })();
+
+    return () => {
+      cancelled = true;
+    };
+  }, [
+    authChecked,
+    isShippingRequired,
+    shippingAddress,
+    isBasketLoaded,
+    isStepDetermined,
+    checkoutStep,
+  ]);
+
   // Handle shipping form completion - transition to payment step
   const handleShippingComplete = async (address: ShippingAddress) => {
     setShippingAddress(address);
     setReturnedFromPayment(false);
     setError(null);
-
-    // Save shipping address to localStorage for persistence
-    try {
-      localStorage.setItem('shippingAddress', JSON.stringify(address));
-    } catch (err) {
-      console.error('Error saving shipping address to localStorage:', err);
-    }
 
     // Fetch payment intent from Stripe API
     const paymentGeneration = ++paymentRequestGenerationRef.current;
@@ -755,6 +786,9 @@ function CheckoutContent() {
       });
 
       console.log('Order placed successfully:', order.number);
+      if (shippingAddress) {
+        void markDefaultShippingAddress(shippingAddress);
+      }
       setCheckoutStep('complete');
       // Clear the saved checkout state since payment succeeded
       sessionStorage.removeItem(CHECKOUT_STATE_KEY);
@@ -816,6 +850,9 @@ function CheckoutContent() {
       });
 
       console.log('Order placed successfully after retry:', order.number);
+      if (checkoutState.shippingAddress) {
+        void markDefaultShippingAddress(checkoutState.shippingAddress);
+      }
       sessionStorage.removeItem(CHECKOUT_STATE_KEY);
       clearCart();
       router.replace('/checkout/confirmation');

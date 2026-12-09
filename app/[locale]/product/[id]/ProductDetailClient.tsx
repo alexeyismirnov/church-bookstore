@@ -611,75 +611,87 @@ export default function ProductDetailClient({
                 })}
               </div>
             ) : (
-              /* Single Product: stack CTA under type/price on phone */
-              <div className="flex flex-col gap-3 bg-gray-50 rounded-xl p-4 min-w-0">
-                <div className="flex flex-wrap items-center justify-between gap-3">
+              /* Single Product: same row layout as variants (CTA under type/price until lg) */
+              <div className="space-y-3 min-w-0">
+                <div
+                  className={`grid items-center gap-x-3 gap-y-3 bg-gray-50 rounded-xl p-3 sm:p-4 min-w-0 overflow-hidden ${
+                    book.price === 0
+                      ? 'grid-cols-[1fr_auto]'
+                      : 'grid-cols-[1fr_auto] lg:grid-cols-[auto_1fr_auto]'
+                  }`}
+                >
                   {/* Book Type */}
                   <div className="flex items-center gap-2 min-w-0">
                     {book.isShippingRequired === false ? (
                       <>
                         <Monitor className="w-5 h-5 text-blue-500 flex-shrink-0" />
-                        <span className="text-blue-600 font-medium">{tProduct('ebook')}</span>
+                        <span className="text-blue-600 font-medium truncate">
+                          {tProduct('ebook')}
+                        </span>
                       </>
                     ) : (
                       <>
                         <Package className="w-5 h-5 text-amber-600 flex-shrink-0" />
-                        <span className="text-amber-700 font-medium">{tProduct('printed')}</span>
+                        <span className="text-amber-700 font-medium truncate">
+                          {tProduct('printed')}
+                        </span>
                       </>
                     )}
                   </div>
 
                   {/* Price */}
-                  <div className="flex items-center gap-2 tabular-nums">
+                  <div className="flex items-center justify-end lg:justify-center gap-2 tabular-nums shrink-0">
                     {book.price === 0 ? (
-                      <span className="text-2xl font-bold text-green-600">
+                      <span className="text-lg sm:text-xl font-bold text-green-600">
                         {t('common.free')}
                       </span>
                     ) : (
                       <>
-                        <span className="text-2xl font-bold text-dark">
-                            {formatPrice(book.price)}
+                        <span className="text-lg sm:text-xl font-bold text-dark">
+                          {formatPrice(book.price)}
+                        </span>
+                        {book.originalPrice && (
+                          <span className="text-base sm:text-lg text-gray-400 line-through">
+                            {formatPrice(book.originalPrice)}
                           </span>
-                          {book.originalPrice && (
-                            <span className="text-lg text-gray-400 line-through">
-                              {formatPrice(book.originalPrice)}
-                            </span>
-                          )}
+                        )}
                       </>
                     )}
                   </div>
-                </div>
 
-                {/* Add to Cart Button - hidden for free books */}
-                {book.price !== 0 && (
-                  <div className="w-full min-w-0">
-                    {book.isShippingRequired === false || book.isInStock ? (
-                      addedToCartVariantId === parseInt(book.id) ? (
-                        <button className="btn-burgundy w-full max-w-full lg:w-auto bg-green-600 hover:bg-green-600">
-                          <Check className="w-4 h-4 inline mr-2" />
-                          {t('common.added')}
-                        </button>
-                      ) : addToCartError ? (
-                        <button className="btn-burgundy w-full max-w-full lg:w-auto bg-red-500 hover:bg-red-600">
-                          {addToCartError}
-                        </button>
+                  {/* CTA full-width until lg — matches multi-variant purchase rows */}
+                  {book.price !== 0 && (
+                    <div className="col-span-2 lg:col-span-1 flex lg:justify-end min-w-0">
+                      {book.isShippingRequired === false || book.isInStock ? (
+                        addedToCartVariantId === parseInt(book.id) ? (
+                          <button className="btn-burgundy w-full max-w-full lg:w-auto bg-green-600 hover:bg-green-600">
+                            <Check className="w-4 h-4 inline mr-2" />
+                            {t('common.added')}
+                          </button>
+                        ) : addToCartError ? (
+                          <button className="btn-burgundy w-full max-w-full lg:w-auto bg-red-500 hover:bg-red-600">
+                            {t('common.error')}
+                          </button>
+                        ) : (
+                          <button
+                            className="btn-burgundy w-full max-w-full lg:w-auto"
+                            onClick={() => handleAddToCart(parseInt(book.id))}
+                          >
+                            <ShoppingCart className="w-4 h-4 inline mr-2" />
+                            {t('common.addToCart')}
+                          </button>
+                        )
                       ) : (
                         <button
-                          className="btn-burgundy w-full max-w-full lg:w-auto"
-                          onClick={() => handleAddToCart(parseInt(book.id))}
+                          className="btn-burgundy w-full max-w-full lg:w-auto opacity-50 cursor-not-allowed active:scale-100"
+                          disabled
                         >
-                          <ShoppingCart className="w-4 h-4 inline mr-2" />
-                          {t('common.addToCart')}
+                          {t('common.outOfStock')}
                         </button>
-                      )
-                    ) : (
-                      <button className="btn-burgundy w-full max-w-full lg:w-auto opacity-50 cursor-not-allowed active:scale-100" disabled>
-                        {t('common.outOfStock')}
-                      </button>
-                    )}
-                  </div>
-                )}
-                {/* Error message display */}
+                      )}
+                    </div>
+                  )}
+                </div>
                 {addToCartError && (
                   <div className="text-sm text-red-600 bg-red-50 px-3 py-2 rounded-lg break-words">
                     {addToCartError}

@@ -225,7 +225,6 @@
     "placeholders": {
       "firstName": "Mary",
       "lastName": "Chen",
-      "phone": "+852 2123 4567",
       "deliveryInstructions": "Leave with building concierge, call on arrival, etc."
     },
     "shippingSection": {

@@ -20,6 +20,13 @@ import {
   toOscarShippingAddress,
   type ShippingContactFields,
 } from '@/app/lib/oscar-address-map';
+import { getPhonePlaceholder } from '@/app/lib/phone-placeholder';
+import {
+  DEFAULT_SHIPPING_COUNTRY,
+  getPreferredShippingCountry,
+  resolveInitialShippingCountry,
+  setPreferredShippingCountry,
+} from '@/app/lib/shipping-country-preference';
 import { useLanguage, useTranslations } from '../../i18n/LanguageContext';
 
 // Re-export ShippingAddress for use by CheckoutForm
@@ -54,14 +61,14 @@ export function ShippingForm({
   const [contact, setContact] = useState<ShippingContactFields>(() =>
     contactFromShippingAddress(initialData)
   );
-  const [country, setCountry] = useState(
-    () => (initialData?.country || 'HK').toUpperCase()
+  // SSR-safe default; preferred country is applied after mount (see effect below).
+  const [country, setCountry] = useState(() =>
+    (initialData?.country || DEFAULT_SHIPPING_COUNTRY).toUpperCase()
   );
-  const [addressData, setAddressData] = useState<AddressData>(() =>
-    initialData
-      ? fromOscarShippingAddress(initialData)
-      : createAddressData('HK')
-  );
+  const [addressData, setAddressData] = useState<AddressData>(() => {
+    if (initialData) return fromOscarShippingAddress(initialData);
+    return createAddressData(DEFAULT_SHIPPING_COUNTRY);
+  });
 
   const [contactErrors, setContactErrors] = useState<
     Partial<Record<keyof ShippingContactFields | 'country', string>>
@@ -75,18 +82,33 @@ export function ShippingForm({
 
   const prevCurrencyRef = useRef(currency);
 
+  // Restore last-selected country from localStorage when starting a fresh form.
+  useEffect(() => {
+    if (initialData?.country) return;
+    const preferred = getPreferredShippingCountry();
+    setCountry(preferred);
+    setAddressData((prev) => {
+      if (prev.regionCode === preferred) return prev;
+      const next = createAddressData(preferred);
+      next.addressLine = prev.addressLine;
+      return next;
+    });
+  }, [initialData?.country]);
+
   // Sync when parent passes new initialData (edit from payment)
   useEffect(() => {
     if (!initialData) return;
     setContact(contactFromShippingAddress(initialData));
-    const nextCountry = (initialData.country || 'HK').toUpperCase();
+    const nextCountry = resolveInitialShippingCountry(initialData.country);
     setCountry(nextCountry);
+    setPreferredShippingCountry(nextCountry);
     setAddressData(fromOscarShippingAddress(initialData));
   }, [initialData]);
 
   const handleCountryChange = useCallback((code: string) => {
     const next = code.toUpperCase();
     setCountry(next);
+    setPreferredShippingCountry(next);
     setAddressData((prev) => {
       const nextData = createAddressData(next);
       // Keep street lines across country switch; clear region-specific slots
@@ -269,6 +291,7 @@ export function ShippingForm({
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (await validate()) {
+      setPreferredShippingCountry(country);
       onComplete({
         ...address,
         phone_number: contact.phone_number.trim(),
@@ -366,7 +389,7 @@ export function ShippingForm({
           value={contact.phone_number}
           onChange={(e) => handleContactChange('phone_number', e.target.value)}
           required
-          placeholder={tCheckout('placeholders.phone')}
+          placeholder={getPhonePlaceholder(country)}
           autoComplete="tel"
           className={`w-full px-4 py-2.5 border rounded-lg focus:ring-2 focus:ring-burgundy focus:border-burgundy transition-colors ${
             contactErrors.phone_number ? 'border-red-500' : 'border-gray-300'
