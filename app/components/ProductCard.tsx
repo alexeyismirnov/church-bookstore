@@ -17,14 +17,13 @@ export default function ProductCard({ book }: ProductCardProps) {
   const [isNavigating, setIsNavigating] = useState(false);
   const { symbol, currency } = useCurrency();
 
-  // Force 2-line format for HKD and TWD (which have wide symbols)
-  // Also add fallback: if currency is not available, default to 2-line format
-  const needsTwoLineFormat = !currency || currency === 'HKD' || currency === 'TWD';
+  // Stack currency over amount only when two variants share one row (HKD/TWD
+  // symbols are wide). A single price has enough room for one line.
+  const canUseStackedPrice = !currency || currency === 'HKD' || currency === 'TWD';
 
-  // Format price with symbol - uses 2-line format for HKD/TWD
-  const formatPrice = (price: number): React.ReactNode => {
+  const formatPrice = (price: number, stackCurrency = false): React.ReactNode => {
     const formattedPrice = price.toFixed(2);
-    if (needsTwoLineFormat) {
+    if (stackCurrency && canUseStackedPrice) {
       return (
         <span className="flex flex-col leading-tight">
           <span>{symbol}</span>
@@ -128,6 +127,7 @@ export default function ProductCard({ book }: ProductCardProps) {
             
             // Show variants if we have them (either real or synthetic)
             if (displayVariants.length > 0) {
+              const stackCurrency = displayVariants.length >= 2;
               return (
                 <div className={`flex flex-col sm:flex-row sm:items-center gap-1 ${displayVariants.length === 2 ? 'sm:justify-between' : 'sm:gap-3'}`}>
                   {[...displayVariants]
@@ -140,7 +140,7 @@ export default function ProductCard({ book }: ProductCardProps) {
                         </span>
                       ) : (
                         <span className="text-lg font-bold text-gold-dark">
-                          {formatPrice(parseFloat(variant.price))}
+                          {formatPrice(parseFloat(variant.price), stackCurrency)}
                         </span>
                       )}
                       {/* Book Type Indicator based on is_shipping_required */}
