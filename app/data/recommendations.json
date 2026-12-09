@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "generatedAt": "2026-06-04T14:58:30.618Z",
-  "productCount": 193,
+  "generatedAt": "2026-12-09T11:47:24.940Z",
+  "productCount": 195,
   "llmEnhanced": true,
   "blendWeights": {
     "algo": 0.4,
@@ -16,22 +16,22 @@
         "llmScore": 1
       },
       {
-        "id": 75,
-        "score": 0.8137,
-        "algoScore": 0.2301,
+        "id": 349,
+        "score": 0.8252,
+        "algoScore": 0.2398,
         "llmScore": 0.9
       },
       {
-        "id": 349,
-        "score": 0.7651,
-        "algoScore": 0.2397,
-        "llmScore": 0.8
+        "id": 166,
+        "score": 0.8158,
+        "algoScore": 0.2319,
+        "llmScore": 0.9
       },
       {
-        "id": 325,
-        "score": 0.7608,
-        "algoScore": 0.2361,
-        "llmScore": 0.8
+        "id": 75,
+        "score": 0.8137,
+        "algoScore": 0.2302,
+        "llmScore": 0.9
       }
     ],
     "2": [
@@ -43,9 +43,9 @@
       },
       {
         "id": 366,
-        "score": 0.6589,
+        "score": 0.7788,
         "algoScore": 0.3022,
-        "llmScore": 0.7
+        "llmScore": 0.9
       },
       {
         "id": 36,
@@ -69,47 +69,47 @@
       },
       {
         "id": 218,
-        "score": 0.7465,
+        "score": 0.8665,
         "algoScore": 0.502,
-        "llmScore": 0.7
-      },
-      {
-        "id": 257,
-        "score": 0.7216,
-        "algoScore": 0.2792,
         "llmScore": 0.9
       },
       {
-        "id": 341,
-        "score": 0.693,
-        "algoScore": 0.3274,
-        "llmScore": 0.8
+        "id": 257,
+        "score": 0.7816,
+        "algoScore": 0.2792,
+        "llmScore": 1
+      },
+      {
+        "id": 352,
+        "score": 0.7301,
+        "algoScore": 0.2923,
+        "llmScore": 0.9
       }
     ],
     "4": [
       {
-        "id": 116,
-        "score": 0.789,
-        "algoScore": 0.375,
+        "id": 112,
+        "score": 0.8611,
+        "algoScore": 0.4837,
         "llmScore": 0.9
+      },
+      {
+        "id": 154,
+        "score": 0.7441,
+        "algoScore": 0.3979,
+        "llmScore": 0.8
+      },
+      {
+        "id": 116,
+        "score": 0.7289,
+        "algoScore": 0.375,
+        "llmScore": 0.8
       },
       {
         "id": 208,
         "score": 0.6756,
         "algoScore": 0.2947,
         "llmScore": 0.8
-      },
-      {
-        "id": 362,
-        "score": 0.6585,
-        "algoScore": 0.3592,
-        "llmScore": 0.7
-      },
-      {
-        "id": 3,
-        "score": 0.6,
-        "algoScore": 0,
-        "llmScore": 1
       }
     ],
     "5": [
@@ -120,30 +120,36 @@
         "llmScore": 1
       },
       {
+        "id": 82,
+        "score": 0.849,
+        "algoScore": 0.6003,
+        "llmScore": 0.9
+      },
+      {
         "id": 72,
         "score": 0.7903,
         "algoScore": 0.6029,
         "llmScore": 0.8
       },
       {
-        "id": 82,
-        "score": 0.789,
-        "algoScore": 0.6003,
-        "llmScore": 0.8
-      },
-      {
         "id": 86,
-        "score": 0.7481,
-        "algoScore": 0.4043,
-        "llmScore": 0.9
+        "score": 0.6881,
+        "algoScore": 0.4044,
+        "llmScore": 0.8
       }
     ],
     "6": [
       {
         "id": 9,
         "score": 1,
-        "algoScore": 0.6123,
+        "algoScore": 0.6124,
         "llmScore": 1
+      },
+      {
+        "id": 217,
+        "score": 0.7448,
+        "algoScore": 0.4054,
+        "llmScore": 0.8
       },
       {
         "id": 75,
@@ -156,31 +162,25 @@
         "score": 0.54,
         "algoScore": 0,
         "llmScore": 0.9
-      },
-      {
-        "id": 85,
-        "score": 0.48,
-        "algoScore": 0,
-        "llmScore": 0.8
       }
     ],
     "7": [
       {
-        "id": 75,
-        "score": 0.8732,
-        "algoScore": 0.5044,
-        "llmScore": 0.8
-      },
-      {
         "id": 86,
-        "score": 0.8727,
+        "score": 0.9327,
         "algoScore": 0.5038,
-        "llmScore": 0.8
+        "llmScore": 0.9
       },
       {
         "id": 5,
         "score": 0.7807,
         "algoScore": 0.3088,
+        "llmScore": 0.9
+      },
+      {
+        "id": 72,
+        "score": 0.7766,
+        "algoScore": 0.3036,
         "llmScore": 0.9
       },
       {
@@ -194,19 +194,7 @@
       {
         "id": 6,
         "score": 1,
-        "algoScore": 0.6123,
-        "llmScore": 1
-      },
-      {
-        "id": 16,
-        "score": 0.642,
-        "algoScore": 0.3398,
-        "llmScore": 0.7
-      },
-      {
-        "id": 368,
-        "score": 0.6,
-        "algoScore": 0,
+        "algoScore": 0.6124,
         "llmScore": 1
       },
       {
@@ -214,20 +202,32 @@
         "score": 0.54,
         "algoScore": 0,
         "llmScore": 0.9
+      },
+      {
+        "id": 75,
+        "score": 0.54,
+        "algoScore": 0,
+        "llmScore": 0.9
+      },
+      {
+        "id": 368,
+        "score": 0.54,
+        "algoScore": 0,
+        "llmScore": 0.9
       }
     ],
     "10": [
+      {
+        "id": 3,
+        "score": 0.7565,
+        "algoScore": 0.3128,
+        "llmScore": 0.8
+      },
       {
         "id": 16,
         "score": 0.7469,
         "algoScore": 0.3019,
         "llmScore": 0.8
-      },
-      {
-        "id": 6,
-        "score": 0.6,
-        "algoScore": 0,
-        "llmScore": 1
       },
       {
         "id": 75,
@@ -236,45 +236,39 @@
         "llmScore": 1
       },
       {
-        "id": 85,
-        "score": 0.5987,
-        "algoScore": 0.2021,
-        "llmScore": 0.7
+        "id": 6,
+        "score": 0.54,
+        "algoScore": 0,
+        "llmScore": 0.9
       }
     ],
     "11": [
       {
-        "id": 6,
-        "score": 0.8655,
-        "algoScore": 0.4206,
-        "llmScore": 0.9
-      },
-      {
         "id": 13,
-        "score": 0.8454,
+        "score": 0.9787,
         "algoScore": 0.6,
-        "llmScore": 0.7
+        "llmScore": 1
       },
       {
-        "id": 341,
-        "score": 0.7737,
-        "algoScore": 0.2751,
+        "id": 12,
+        "score": 0.9225,
+        "algoScore": 0.606,
         "llmScore": 0.9
       },
       {
-        "id": 378,
-        "score": 0.6798,
-        "algoScore": 0.3376,
-        "llmScore": 0.7
+        "id": 3,
+        "score": 0.8477,
+        "algoScore": 0.4875,
+        "llmScore": 0.9
+      },
+      {
+        "id": 16,
+        "score": 0.7879,
+        "algoScore": 0.4878,
+        "llmScore": 0.8
       }
     ],
     "12": [
-      {
-        "id": 341,
-        "score": 0.6,
-        "algoScore": 0.2751,
-        "llmScore": 0.7
-      },
       {
         "id": 51,
         "score": 0.6,
@@ -292,9 +286,21 @@
         "score": 0.54,
         "algoScore": 0,
         "llmScore": 0.9
+      },
+      {
+        "id": 67,
+        "score": 0.54,
+        "algoScore": 0,
+        "llmScore": 0.9
       }
     ],
     "13": [
+      {
+        "id": 11,
+        "score": 0.9399,
+        "algoScore": 0.6,
+        "llmScore": 0.9
+      },
       {
         "id": 3,
         "score": 0.9253,
@@ -303,46 +309,40 @@
       },
       {
         "id": 16,
-        "score": 0.8653,
+        "score": 0.8053,
         "algoScore": 0.4881,
+        "llmScore": 0.8
+      },
+      {
+        "id": 377,
+        "score": 0.7654,
+        "algoScore": 0.3382,
         "llmScore": 0.9
-      },
-      {
-        "id": 378,
-        "score": 0.7052,
-        "algoScore": 0.3379,
-        "llmScore": 0.8
-      },
-      {
-        "id": 341,
-        "score": 0.6634,
-        "algoScore": 0.2752,
-        "llmScore": 0.8
       }
     ],
     "14": [
       {
+        "id": 6,
+        "score": 0.7446,
+        "algoScore": 0.235,
+        "llmScore": 0.9
+      },
+      {
         "id": 85,
         "score": 0.7035,
-        "algoScore": 0.1682,
-        "llmScore": 1
+        "algoScore": 0.1681,
+        "llmScore": 0.9
       },
       {
         "id": 32,
-        "score": 0.6433,
+        "score": 0.7032,
         "algoScore": 0.1678,
         "llmScore": 0.9
       },
       {
-        "id": 34,
-        "score": 0.6,
-        "algoScore": 0,
-        "llmScore": 1
-      },
-      {
-        "id": 38,
-        "score": 0.5838,
-        "algoScore": 0.1688,
+        "id": 83,
+        "score": 0.6964,
+        "algoScore": 0.265,
         "llmScore": 0.8
       }
     ],
@@ -350,14 +350,14 @@
       {
         "id": 85,
         "score": 0.9189,
-        "algoScore": 0.5182,
+        "algoScore": 0.5181,
         "llmScore": 1
       },
       {
-        "id": 34,
-        "score": 0.6,
-        "algoScore": 0,
-        "llmScore": 1
+        "id": 6,
+        "score": 0.6246,
+        "algoScore": 0.235,
+        "llmScore": 0.8
       },
       {
         "id": 32,
@@ -366,7 +366,7 @@
         "llmScore": 0.9
       },
       {
-        "id": 86,
+        "id": 31,
         "score": 0.54,
         "algoScore": 0,
         "llmScore": 0.9
@@ -374,28 +374,28 @@
     ],
     "16": [
       {
-        "id": 3,
-        "score": 0.9784,
-        "algoScore": 0.6149,
+        "id": 169,
+        "score": 1,
+        "algoScore": 0.65,
         "llmScore": 1
       },
       {
-        "id": 257,
-        "score": 0.7155,
-        "algoScore": 0.2852,
+        "id": 3,
+        "score": 0.9184,
+        "algoScore": 0.6149,
         "llmScore": 0.9
       },
       {
-        "id": 358,
-        "score": 0.6589,
-        "algoScore": 0.2908,
+        "id": 17,
+        "score": 0.8729,
+        "algoScore": 0.6385,
         "llmScore": 0.8
       },
       {
-        "id": 217,
-        "score": 0.5963,
-        "algoScore": 0.2865,
-        "llmScore": 0.7
+        "id": 218,
+        "score": 0.7886,
+        "algoScore": 0.5016,
+        "llmScore": 0.8
       }
     ],
     "17": [
@@ -407,21 +407,21 @@
       },
       {
         "id": 16,
-        "score": 0.879,
-        "algoScore": 0.6384,
+        "score": 0.819,
+        "algoScore": 0.6385,
+        "llmScore": 0.8
+      },
+      {
+        "id": 197,
+        "score": 0.54,
+        "algoScore": 0,
         "llmScore": 0.9
       },
       {
-        "id": 169,
-        "score": 0.7084,
-        "algoScore": 0.5431,
-        "llmScore": 0.7
-      },
-      {
-        "id": 194,
-        "score": 0.48,
+        "id": 108,
+        "score": 0.54,
         "algoScore": 0,
-        "llmScore": 0.8
+        "llmScore": 0.9
       }
     ],
     "18": [
@@ -433,18 +433,18 @@
       },
       {
         "id": 16,
-        "score": 0.9441,
-        "algoScore": 0.648,
-        "llmScore": 1
+        "score": 0.7641,
+        "algoScore": 0.6481,
+        "llmScore": 0.7
       },
       {
-        "id": 194,
+        "id": 197,
         "score": 0.54,
         "algoScore": 0,
         "llmScore": 0.9
       },
       {
-        "id": 197,
+        "id": 108,
         "score": 0.54,
         "algoScore": 0,
         "llmScore": 0.9
@@ -458,22 +458,22 @@
         "llmScore": 1
       },
       {
-        "id": 72,
-        "score": 0.8561,
-        "algoScore": 0.6142,
-        "llmScore": 0.9
+        "id": 82,
+        "score": 0.9137,
+        "algoScore": 0.6095,
+        "llmScore": 1
       },
       {
-        "id": 82,
-        "score": 0.8537,
-        "algoScore": 0.6094,
+        "id": 72,
+        "score": 0.8562,
+        "algoScore": 0.6143,
         "llmScore": 0.9
       },
       {
         "id": 86,
-        "score": 0.6964,
-        "algoScore": 0.4203,
-        "llmScore": 0.8
+        "score": 0.7564,
+        "algoScore": 0.4204,
+        "llmScore": 0.9
       }
     ],
     "20": [
@@ -490,50 +490,50 @@
         "llmScore": 0.9
       },
       {
-        "id": 74,
-        "score": 0.8327,
-        "algoScore": 0.4777,
-        "llmScore": 0.9
+        "id": 178,
+        "score": 0.7793,
+        "algoScore": 0.4884,
+        "llmScore": 0.8
       },
       {
-        "id": 178,
-        "score": 0.7794,
-        "algoScore": 0.4886,
+        "id": 74,
+        "score": 0.7728,
+        "algoScore": 0.4778,
         "llmScore": 0.8
       }
     ],
     "22": [
       {
+        "id": 247,
+        "score": 0.8263,
+        "algoScore": 0.2218,
+        "llmScore": 1
+      },
+      {
         "id": 168,
-        "score": 0.8965,
+        "score": 0.7996,
         "algoScore": 0.1956,
         "llmScore": 1
       },
       {
-        "id": 247,
-        "score": 0.876,
-        "algoScore": 0.2216,
+        "id": 79,
+        "score": 0.7629,
+        "algoScore": 0.2185,
         "llmScore": 0.9
       },
       {
         "id": 214,
-        "score": 0.8027,
-        "algoScore": 0.1733,
-        "llmScore": 0.9
-      },
-      {
-        "id": 93,
-        "score": 0.54,
-        "algoScore": 0,
+        "score": 0.7166,
+        "algoScore": 0.1731,
         "llmScore": 0.9
       }
     ],
     "23": [
       {
         "id": 42,
-        "score": 0.9794,
+        "score": 0.8594,
         "algoScore": 0.5,
-        "llmScore": 1
+        "llmScore": 0.8
       },
       {
         "id": 27,
@@ -542,10 +542,10 @@
         "llmScore": 0.7
       },
       {
-        "id": 46,
-        "score": 0.6318,
-        "algoScore": 0.2,
-        "llmScore": 0.8
+        "id": 385,
+        "score": 0.6,
+        "algoScore": 0,
+        "llmScore": 1
       },
       {
         "id": 61,
@@ -557,15 +557,15 @@
     "25": [
       {
         "id": 29,
-        "score": 1,
+        "score": 0.94,
         "algoScore": 0.5231,
-        "llmScore": 1
+        "llmScore": 0.9
       },
       {
         "id": 28,
-        "score": 0.9824,
+        "score": 0.9224,
         "algoScore": 0.5,
-        "llmScore": 1
+        "llmScore": 0.9
       },
       {
         "id": 191,
@@ -574,7 +574,7 @@
         "llmScore": 1
       },
       {
-        "id": 20,
+        "id": 73,
         "score": 0.54,
         "algoScore": 0,
         "llmScore": 0.9
@@ -588,48 +588,48 @@
         "llmScore": 0.9
       },
       {
-        "id": 27,
-        "score": 0.8011,
-        "algoScore": 0.5022,
-        "llmScore": 0.7
-      },
-      {
-        "id": 63,
-        "score": 0.7994,
-        "algoScore": 0.5,
-        "llmScore": 0.7
-      },
-      {
         "id": 53,
         "score": 0.7645,
-        "algoScore": 0.2167,
+        "algoScore": 0.2168,
         "llmScore": 1
+      },
+      {
+        "id": 39,
+        "score": 0.6345,
+        "algoScore": 0.2036,
+        "llmScore": 0.8
+      },
+      {
+        "id": 366,
+        "score": 0.54,
+        "algoScore": 0,
+        "llmScore": 0.9
       }
     ],
     "27": [
       {
         "id": 41,
-        "score": 0.9378,
+        "score": 0.8777,
         "algoScore": 0.5,
+        "llmScore": 0.8
+      },
+      {
+        "id": 59,
+        "score": 0.7659,
+        "algoScore": 0.3593,
+        "llmScore": 0.8
+      },
+      {
+        "id": 52,
+        "score": 0.7051,
+        "algoScore": 0.2075,
         "llmScore": 0.9
       },
       {
         "id": 38,
-        "score": 0.7043,
-        "algoScore": 0.2066,
+        "score": 0.7044,
+        "algoScore": 0.2067,
         "llmScore": 0.9
-      },
-      {
-        "id": 52,
-        "score": 0.6451,
-        "algoScore": 0.2075,
-        "llmScore": 0.8
-      },
-      {
-        "id": 46,
-        "score": 0.644,
-        "algoScore": 0.2062,
-        "llmScore": 0.8
       }
     ],
     "28": [
@@ -637,28 +637,34 @@
         "id": 25,
         "score": 1,
         "algoScore": 0.5,
-        "llmScore": 1
+        "llmScore": 0
       },
       {
         "id": 29,
-        "score": 0.94,
+        "score": 1,
         "algoScore": 0.5,
-        "llmScore": 0.9
+        "llmScore": 0
       },
       {
-        "id": 27,
-        "score": 0.64,
-        "algoScore": 0.2,
-        "llmScore": 0.8
+        "id": 53,
+        "score": 1,
+        "algoScore": 0.5,
+        "llmScore": 0
       },
       {
-        "id": 41,
-        "score": 0.64,
+        "id": 23,
+        "score": 0,
         "algoScore": 0.2,
-        "llmScore": 0.8
+        "llmScore": 0
       }
     ],
     "29": [
+      {
+        "id": 25,
+        "score": 1,
+        "algoScore": 0.5231,
+        "llmScore": 1
+      },
       {
         "id": 28,
         "score": 0.9824,
@@ -666,30 +672,24 @@
         "llmScore": 1
       },
       {
-        "id": 25,
-        "score": 0.94,
-        "algoScore": 0.5231,
+        "id": 73,
+        "score": 0.54,
+        "algoScore": 0,
         "llmScore": 0.9
       },
       {
-        "id": 53,
-        "score": 0.8644,
-        "algoScore": 0.5027,
-        "llmScore": 0.8
-      },
-      {
-        "id": 27,
-        "score": 0.6344,
-        "algoScore": 0.2019,
-        "llmScore": 0.8
+        "id": 20,
+        "score": 0.54,
+        "algoScore": 0,
+        "llmScore": 0.9
       }
     ],
     "31": [
       {
         "id": 34,
-        "score": 1,
+        "score": 0.94,
         "algoScore": 0.6,
-        "llmScore": 1
+        "llmScore": 0.9
       },
       {
         "id": 32,
@@ -699,15 +699,15 @@
       },
       {
         "id": 38,
-        "score": 0.8733,
+        "score": 0.8133,
         "algoScore": 0.5,
-        "llmScore": 0.9
+        "llmScore": 0.8
       },
       {
-        "id": 52,
-        "score": 0.8733,
-        "algoScore": 0.5,
-        "llmScore": 0.9
+        "id": 6,
+        "score": 0.6,
+        "algoScore": 0,
+        "llmScore": 1
       }
     ],
     "32": [
@@ -718,21 +718,21 @@
         "llmScore": 1
       },
       {
-        "id": 39,
-        "score": 0.8733,
-        "algoScore": 0.5,
-        "llmScore": 0.9
+        "id": 31,
+        "score": 0.88,
+        "algoScore": 0.6,
+        "llmScore": 0.8
       },
       {
-        "id": 31,
-        "score": 0.82,
-        "algoScore": 0.6,
-        "llmScore": 0.7
+        "id": 38,
+        "score": 0.8216,
+        "algoScore": 0.5124,
+        "llmScore": 0.8
       },
       {
         "id": 52,
         "score": 0.8154,
-        "algoScore": 0.5031,
+        "algoScore": 0.5032,
         "llmScore": 0.8
       }
     ],
@@ -751,15 +751,15 @@
       },
       {
         "id": 52,
-        "score": 0.8733,
+        "score": 0.8133,
         "algoScore": 0.5,
-        "llmScore": 0.9
+        "llmScore": 0.8
       },
       {
-        "id": 38,
-        "score": 0.7533,
-        "algoScore": 0.5,
-        "llmScore": 0.7
+        "id": 85,
+        "score": 0.6,
+        "algoScore": 0,
+        "llmScore": 1
       }
     ],
     "36": [
@@ -771,70 +771,70 @@
       },
       {
         "id": 67,
-        "score": 0.9945,
+        "score": 0.9962,
         "algoScore": 0.9904,
         "llmScore": 1
       },
       {
         "id": 68,
-        "score": 0.9945,
+        "score": 0.9962,
         "algoScore": 0.9904,
         "llmScore": 1
       },
       {
         "id": 69,
-        "score": 0.9945,
+        "score": 0.9962,
         "algoScore": 0.9904,
         "llmScore": 1
       }
     ],
     "37": [
       {
-        "id": 27,
-        "score": 0.9288,
-        "algoScore": 0.5028,
-        "llmScore": 0.9
-      },
-      {
-        "id": 39,
-        "score": 0.7198,
-        "algoScore": 0.3101,
-        "llmScore": 0.8
-      },
-      {
-        "id": 46,
-        "score": 0.7016,
-        "algoScore": 0.209,
-        "llmScore": 0.9
+        "id": 26,
+        "score": 1,
+        "algoScore": 0.5173,
+        "llmScore": 1
       },
       {
         "id": 53,
         "score": 0.6386,
         "algoScore": 0.2051,
         "llmScore": 0.8
+      },
+      {
+        "id": 75,
+        "score": 0.54,
+        "algoScore": 0,
+        "llmScore": 0.9
+      },
+      {
+        "id": 341,
+        "score": 0.54,
+        "algoScore": 0,
+        "llmScore": 0.9
       }
     ],
     "38": [
       {
         "id": 52,
-        "score": 0.8699,
-        "algoScore": 0.51,
-        "llmScore": 0.9
-      },
-      {
-        "id": 34,
-        "score": 0.8634,
-        "algoScore": 0.5,
-        "llmScore": 0.9
-      },
-      {
-        "id": 27,
-        "score": 0.6,
-        "algoScore": 0,
+        "score": 0.9299,
+        "algoScore": 0.5101,
         "llmScore": 1
       },
       {
-        "id": 86,
+        "id": 48,
+        "score": 0.8068,
+        "algoScore": 0.5053,
+        "llmScore": 0.8
+      },
+      {
+        "id": 31,
+        "score": 0.8034,
+        "algoScore": 0.5,
+        "llmScore": 0.8
+      },
+      {
+        "id": 27,
         "score": 0.6,
         "algoScore": 0,
         "llmScore": 1
@@ -843,26 +843,26 @@
     "39": [
       {
         "id": 36,
-        "score": 1,
-        "algoScore": 0.6124,
-        "llmScore": 1
-      },
-      {
-        "id": 67,
-        "score": 0.9997,
-        "algoScore": 0.6119,
-        "llmScore": 1
-      },
-      {
-        "id": 48,
-        "score": 0.8706,
-        "algoScore": 0.5062,
+        "score": 0.94,
+        "algoScore": 0.6125,
         "llmScore": 0.9
       },
       {
-        "id": 51,
-        "score": 0.8666,
-        "algoScore": 0.5,
+        "id": 70,
+        "score": 0.94,
+        "algoScore": 0.6125,
+        "llmScore": 0.9
+      },
+      {
+        "id": 67,
+        "score": 0.9397,
+        "algoScore": 0.612,
+        "llmScore": 0.9
+      },
+      {
+        "id": 68,
+        "score": 0.9397,
+        "algoScore": 0.612,
         "llmScore": 0.9
       }
     ],
@@ -874,22 +874,22 @@
         "llmScore": 1
       },
       {
-        "id": 42,
-        "score": 0.94,
+        "id": 43,
+        "score": 1,
         "algoScore": 0.5,
-        "llmScore": 0.9
+        "llmScore": 1
       },
       {
-        "id": 43,
-        "score": 0.94,
+        "id": 42,
+        "score": 0.88,
         "algoScore": 0.5,
-        "llmScore": 0.9
+        "llmScore": 0.8
       },
       {
         "id": 28,
-        "score": 0.6,
+        "score": 0.7,
         "algoScore": 0.2,
-        "llmScore": 1
+        "llmScore": 0.9
       }
     ],
     "42": [
@@ -898,6 +898,12 @@
         "score": 0.94,
         "algoScore": 0.5,
         "llmScore": 0.9
+      },
+      {
+        "id": 23,
+        "score": 0.88,
+        "algoScore": 0.5,
+        "llmScore": 0.8
       },
       {
         "id": 32,
@@ -910,12 +916,6 @@
         "score": 0.76,
         "algoScore": 0.2,
         "llmScore": 1
-      },
-      {
-        "id": 25,
-        "score": 0.64,
-        "algoScore": 0.2,
-        "llmScore": 0.8
       }
     ],
     "43": [
@@ -932,16 +932,16 @@
         "llmScore": 1
       },
       {
-        "id": 46,
-        "score": 0.7,
-        "algoScore": 0.2,
+        "id": 42,
+        "score": 0.94,
+        "algoScore": 0.5,
         "llmScore": 0.9
       },
       {
-        "id": 39,
-        "score": 0.64,
+        "id": 38,
+        "score": 0.7,
         "algoScore": 0.2,
-        "llmScore": 0.8
+        "llmScore": 0.9
       }
     ],
     "46": [
@@ -958,39 +958,39 @@
         "llmScore": 0.9
       },
       {
-        "id": 27,
-        "score": 0.8324,
-        "algoScore": 0.2062,
-        "llmScore": 0.8
+        "id": 208,
+        "score": 0.6,
+        "algoScore": 0,
+        "llmScore": 1
       },
       {
-        "id": 52,
-        "score": 0.8229,
-        "algoScore": 0.2007,
-        "llmScore": 0.8
+        "id": 362,
+        "score": 0.6,
+        "algoScore": 0,
+        "llmScore": 1
       }
     ],
     "47": [
       {
         "id": 64,
-        "score": 0.94,
+        "score": 1,
         "algoScore": 0.6,
-        "llmScore": 0.9
-      },
-      {
-        "id": 49,
-        "score": 0.9333,
-        "algoScore": 0.5,
         "llmScore": 1
       },
       {
-        "id": 32,
-        "score": 0.6133,
-        "algoScore": 0.2,
+        "id": 49,
+        "score": 0.8133,
+        "algoScore": 0.5,
         "llmScore": 0.8
       },
       {
-        "id": 302,
+        "id": 156,
+        "score": 0.54,
+        "algoScore": 0,
+        "llmScore": 0.9
+      },
+      {
+        "id": 194,
         "score": 0.54,
         "algoScore": 0,
         "llmScore": 0.9
@@ -998,39 +998,45 @@
     ],
     "48": [
       {
-        "id": 39,
-        "score": 0.9375,
-        "algoScore": 0.5062,
-        "llmScore": 1
-      },
-      {
         "id": 52,
-        "score": 0.8852,
+        "score": 0.8853,
         "algoScore": 0.5179,
         "llmScore": 0.9
       },
       {
-        "id": 67,
-        "score": 0.8182,
-        "algoScore": 0.5073,
+        "id": 36,
+        "score": 0.8184,
+        "algoScore": 0.5076,
         "llmScore": 0.8
       },
       {
-        "id": 38,
-        "score": 0.8168,
-        "algoScore": 0.5052,
-        "llmScore": 0.8
+        "id": 87,
+        "score": 0.6,
+        "algoScore": 0,
+        "llmScore": 1
+      },
+      {
+        "id": 82,
+        "score": 0.6,
+        "algoScore": 0,
+        "llmScore": 1
       }
     ],
     "49": [
       {
-        "id": 64,
+        "id": 65,
+        "score": 0.94,
+        "algoScore": 0.5,
+        "llmScore": 0.9
+      },
+      {
+        "id": 47,
         "score": 0.88,
         "algoScore": 0.5,
         "llmScore": 0.8
       },
       {
-        "id": 65,
+        "id": 64,
         "score": 0.88,
         "algoScore": 0.5,
         "llmScore": 0.8
@@ -1040,27 +1046,9 @@
         "score": 0.6,
         "algoScore": 0,
         "llmScore": 1
-      },
-      {
-        "id": 263,
-        "score": 0.6,
-        "algoScore": 0,
-        "llmScore": 1
       }
     ],
     "50": [
-      {
-        "id": 48,
-        "score": 0.8133,
-        "algoScore": 0.5,
-        "llmScore": 0.8
-      },
-      {
-        "id": 108,
-        "score": 0.6,
-        "algoScore": 0,
-        "llmScore": 1
-      },
       {
         "id": 197,
         "score": 0.6,
@@ -1072,6 +1060,18 @@
         "score": 0.6,
         "algoScore": 0,
         "llmScore": 1
+      },
+      {
+        "id": 108,
+        "score": 0.6,
+        "algoScore": 0,
+        "llmScore": 1
+      },
+      {
+        "id": 89,
+        "score": 0.54,
+        "algoScore": 0,
+        "llmScore": 0.9
       }
     ],
     "51": [
@@ -1094,36 +1094,36 @@
         "llmScore": 0.9
       },
       {
-        "id": 67,
-        "score": 0.8733,
-        "algoScore": 0.5,
+        "id": 53,
+        "score": 0.74,
+        "algoScore": 0.3,
         "llmScore": 0.9
       }
     ],
     "52": [
       {
         "id": 38,
-        "score": 0.9364,
-        "algoScore": 0.51,
+        "score": 0.8764,
+        "algoScore": 0.5101,
+        "llmScore": 0.9
+      },
+      {
+        "id": 82,
+        "score": 0.6,
+        "algoScore": 0,
         "llmScore": 1
       },
       {
-        "id": 48,
-        "score": 0.8216,
-        "algoScore": 0.5179,
-        "llmScore": 0.8
+        "id": 19,
+        "score": 0.6,
+        "algoScore": 0,
+        "llmScore": 1
       },
       {
-        "id": 34,
-        "score": 0.8098,
-        "algoScore": 0.5,
-        "llmScore": 0.8
-      },
-      {
-        "id": 60,
-        "score": 0.6265,
-        "algoScore": 0.313,
-        "llmScore": 0.7
+        "id": 86,
+        "score": 0.54,
+        "algoScore": 0,
+        "llmScore": 0.9
       }
     ],
     "53": [
@@ -1135,21 +1135,21 @@
       },
       {
         "id": 51,
-        "score": 0.7187,
+        "score": 0.7787,
         "algoScore": 0.3,
-        "llmScore": 0.8
+        "llmScore": 0.9
       },
       {
-        "id": 39,
+        "id": 366,
         "score": 0.6,
         "algoScore": 0,
         "llmScore": 1
       },
       {
-        "id": 37,
-        "score": 0.5832,
-        "algoScore": 0.2051,
-        "llmScore": 0.7
+        "id": 39,
+        "score": 0.54,
+        "algoScore": 0,
+        "llmScore": 0.9
       }
     ],
     "54": [
@@ -1166,59 +1166,73 @@
         "llmScore": 0.7
       },
       {
-        "id": 27,
-        "score": 0.5533,
-        "algoScore": 0.2,
+        "id": 53,
+        "score": 0.62,
+        "algoScore": 0.3,
         "llmScore": 0.7
       },
       {
         "id": 80,
-        "score": 0.54,
+        "score": 0.6,
         "algoScore": 0,
-        "llmScore": 0.9
+        "llmScore": 1
       }
     ],
     "55": [
       {
-        "id": 57,
-        "score": 0.72,
-        "algoScore": 0.3,
-        "llmScore": 0.8
-      },
-      {
-        "id": 63,
-        "score": 0.72,
-        "algoScore": 0.3,
-        "llmScore": 0.8
-      },
-      {
-        "id": 27,
-        "score": 0.7,
-        "algoScore": 0.2,
+        "id": 49,
+        "score": 0.94,
+        "algoScore": 0.5,
         "llmScore": 0.9
       },
       {
-        "id": 52,
-        "score": 0.66,
-        "algoScore": 0.3,
-        "llmScore": 0.7
+        "id": 47,
+        "score": 0.88,
+        "algoScore": 0.5,
+        "llmScore": 0.8
+      },
+      {
+        "id": 64,
+        "score": 0.88,
+        "algoScore": 0.5,
+        "llmScore": 0.8
+      },
+      {
+        "id": 65,
+        "score": 0.88,
+        "algoScore": 0.5,
+        "llmScore": 0.8
       }
     ],
     "57": [
       {
         "id": 61,
-        "score": 1,
+        "score": 0.88,
         "algoScore": 0.6,
+        "llmScore": 0.8
+      },
+      {
+        "id": 116,
+        "score": 0.6,
+        "algoScore": 0,
         "llmScore": 1
       },
       {
-        "id": 52,
-        "score": 0.94,
-        "algoScore": 0.6,
+        "id": 357,
+        "score": 0.54,
+        "algoScore": 0,
         "llmScore": 0.9
       },
       {
-        "id": 59,
+        "id": 154,
+        "score": 0.54,
+        "algoScore": 0,
+        "llmScore": 0.9
+      }
+    ],
+    "58": [
+      {
+        "id": 61,
         "score": 0.88,
         "algoScore": 0.6,
         "llmScore": 0.8
@@ -1228,58 +1242,44 @@
         "score": 0.8733,
         "algoScore": 0.5,
         "llmScore": 0.9
-      }
-    ],
-    "58": [
-      {
-        "id": 48,
-        "score": 0.8733,
-        "algoScore": 0.5,
-        "llmScore": 0.9
-      },
-      {
-        "id": 61,
-        "score": 0.82,
-        "algoScore": 0.6,
-        "llmScore": 0.7
-      },
-      {
-        "id": 46,
-        "score": 0.6,
-        "algoScore": 0,
-        "llmScore": 1
       },
       {
         "id": 112,
         "score": 0.6,
         "algoScore": 0,
         "llmScore": 1
+      },
+      {
+        "id": 87,
+        "score": 0.54,
+        "algoScore": 0,
+        "llmScore": 0.9
       }
     ],
     "59": [
       {
         "id": 51,
-        "score": 0.9958,
+        "score": 0.9957,
         "algoScore": 0.6,
         "llmScore": 1
       },
       {
         "id": 36,
-        "score": 0.8824,
-        "algoScore": 0.5191,
-        "llmScore": 0.9
+        "score": 0.8225,
+        "algoScore": 0.5193,
+        "llmScore": 0.8
       },
       {
         "id": 39,
-        "score": 0.8698,
+        "score": 0.8098,
         "algoScore": 0.5,
-        "llmScore": 0.9
+        "llmScore": 0.8
       },
       {
-        "id": 67,
-        "score": 0.7619,
-        "algoScore": 0.5184,
-        "llmScore": 0.7
+        "id": 27,
+        "score": 0.777,
+        "algoScore": 0.3593,
+        "llmScore": 0.9
       }
     ],
     "60": [
@@ -1302,7 +1302,7 @@
         "llmScore": 1
       },
       {
-        "id": 380,
+        "id": 71,
         "score": 0.54,
         "algoScore": 0,
         "llmScore": 0.9
@@ -1317,18 +1317,18 @@
       },
       {
         "id": 39,
-        "score": 0.8827,
-        "algoScore": 0.5171,
-        "llmScore": 0.9
-      },
-      {
-        "id": 48,
         "score": 0.8227,
-        "algoScore": 0.517,
+        "algoScore": 0.5171,
         "llmScore": 0.8
       },
       {
-        "id": 46,
+        "id": 208,
+        "score": 0.6,
+        "algoScore": 0,
+        "llmScore": 1
+      },
+      {
+        "id": 362,
         "score": 0.6,
         "algoScore": 0,
         "llmScore": 1
@@ -1348,99 +1348,7 @@
         "llmScore": 0.9
       },
       {
-        "id": 39,
-        "score": 0.8733,
-        "algoScore": 0.5,
-        "llmScore": 0.9
-      },
-      {
-        "id": 48,
-        "score": 0.8733,
-        "algoScore": 0.5,
-        "llmScore": 0.9
-      }
-    ],
-    "63": [
-      {
-        "id": 27,
-        "score": 1,
-        "algoScore": 0.5,
-        "llmScore": 1
-      },
-      {
-        "id": 52,
-        "score": 0.72,
-        "algoScore": 0.3,
-        "llmScore": 0.8
-      },
-      {
-        "id": 53,
-        "score": 0.72,
-        "algoScore": 0.3,
-        "llmScore": 0.8
-      },
-      {
-        "id": 61,
-        "score": 0.72,
-        "algoScore": 0.3,
-        "llmScore": 0.8
-      }
-    ],
-    "64": [
-      {
-        "id": 49,
-        "score": 0.8732,
-        "algoScore": 0.5,
-        "llmScore": 0.9
-      },
-      {
-        "id": 302,
-        "score": 0.6,
-        "algoScore": 0,
-        "llmScore": 1
-      },
-      {
-        "id": 53,
-        "score": 0.561,
-        "algoScore": 0.2116,
-        "llmScore": 0.7
-      },
-      {
-        "id": 156,
-        "score": 0.54,
-        "algoScore": 0,
-        "llmScore": 0.9
-      }
-    ],
-    "65": [
-      {
-        "id": 64,
-        "score": 0.94,
-        "algoScore": 0.6002,
-        "llmScore": 0.9
-      },
-      {
-        "id": 49,
-        "score": 0.9332,
-        "algoScore": 0.5,
-        "llmScore": 1
-      },
-      {
-        "id": 53,
-        "score": 0.84,
-        "algoScore": 0.3602,
-        "llmScore": 1
-      },
-      {
-        "id": 47,
-        "score": 0.8199,
-        "algoScore": 0.6,
-        "llmScore": 0.7
-      }
-    ],
-    "66": [
-      {
-        "id": 48,
+        "id": 59,
         "score": 0.94,
         "algoScore": 0.6,
         "llmScore": 0.9
@@ -1450,17 +1358,109 @@
         "score": 0.9333,
         "algoScore": 0.5,
         "llmScore": 1
+      }
+    ],
+    "63": [
+      {
+        "id": 55,
+        "score": 0.84,
+        "algoScore": 0.3,
+        "llmScore": 1
       },
       {
-        "id": 36,
+        "id": 91,
+        "score": 0.54,
+        "algoScore": 0,
+        "llmScore": 0.9
+      },
+      {
+        "id": 111,
+        "score": 0.54,
+        "algoScore": 0,
+        "llmScore": 0.9
+      },
+      {
+        "id": 366,
+        "score": 0.54,
+        "algoScore": 0,
+        "llmScore": 0.9
+      }
+    ],
+    "64": [
+      {
+        "id": 47,
+        "score": 0.9399,
+        "algoScore": 0.6,
+        "llmScore": 0.9
+      },
+      {
+        "id": 65,
+        "score": 0.88,
+        "algoScore": 0.6002,
+        "llmScore": 0.8
+      },
+      {
+        "id": 302,
+        "score": 0.6,
+        "algoScore": 0,
+        "llmScore": 1
+      },
+      {
+        "id": 238,
+        "score": 0.54,
+        "algoScore": 0,
+        "llmScore": 0.9
+      }
+    ],
+    "65": [
+      {
+        "id": 64,
+        "score": 0.88,
+        "algoScore": 0.6002,
+        "llmScore": 0.8
+      },
+      {
+        "id": 49,
+        "score": 0.8732,
+        "algoScore": 0.5,
+        "llmScore": 0.9
+      },
+      {
+        "id": 53,
+        "score": 0.84,
+        "algoScore": 0.3602,
+        "llmScore": 1
+      },
+      {
+        "id": 366,
+        "score": 0.54,
+        "algoScore": 0,
+        "llmScore": 0.9
+      }
+    ],
+    "66": [
+      {
+        "id": 39,
+        "score": 0.9333,
+        "algoScore": 0.5,
+        "llmScore": 1
+      },
+      {
+        "id": 67,
         "score": 0.8733,
         "algoScore": 0.5,
         "llmScore": 0.9
       },
       {
-        "id": 51,
-        "score": 0.8133,
-        "algoScore": 0.5,
+        "id": 366,
+        "score": 0.54,
+        "algoScore": 0,
+        "llmScore": 0.9
+      },
+      {
+        "id": 341,
+        "score": 0.48,
+        "algoScore": 0,
         "llmScore": 0.8
       }
     ],
@@ -1531,13 +1531,13 @@
       },
       {
         "id": 36,
-        "score": 0.9945,
+        "score": 0.9962,
         "algoScore": 0.9904,
         "llmScore": 1
       },
       {
         "id": 70,
-        "score": 0.9945,
+        "score": 0.9962,
         "algoScore": 0.9904,
         "llmScore": 1
       }
@@ -1551,19 +1551,19 @@
       },
       {
         "id": 67,
-        "score": 0.9945,
+        "score": 0.9962,
         "algoScore": 0.9904,
         "llmScore": 1
       },
       {
         "id": 68,
-        "score": 0.9945,
+        "score": 0.9962,
         "algoScore": 0.9904,
         "llmScore": 1
       },
       {
         "id": 69,
-        "score": 0.9945,
+        "score": 0.9962,
         "algoScore": 0.9904,
         "llmScore": 1
       }
@@ -1571,9 +1571,9 @@
     "71": [
       {
         "id": 80,
-        "score": 0.94,
+        "score": 1,
         "algoScore": 0.2452,
-        "llmScore": 0.9
+        "llmScore": 1
       },
       {
         "id": 60,
@@ -1588,35 +1588,35 @@
         "llmScore": 0.9
       },
       {
-        "id": 380,
-        "score": 0.754,
-        "algoScore": 0.1679,
-        "llmScore": 0.8
+        "id": 85,
+        "score": 0.7623,
+        "algoScore": 0.2098,
+        "llmScore": 0.7
       }
     ],
     "72": [
       {
-        "id": 5,
-        "score": 0.8726,
-        "algoScore": 0.6029,
+        "id": 86,
+        "score": 0.8086,
+        "algoScore": 0.4125,
+        "llmScore": 0.9
+      },
+      {
+        "id": 325,
+        "score": 0.7452,
+        "algoScore": 0.3152,
+        "llmScore": 0.9
+      },
+      {
+        "id": 1,
+        "score": 0.6991,
+        "algoScore": 0.3364,
         "llmScore": 0.8
       },
       {
-        "id": 86,
-        "score": 0.8086,
-        "algoScore": 0.4124,
-        "llmScore": 0.9
-      },
-      {
         "id": 75,
-        "score": 0.7457,
-        "algoScore": 0.3158,
-        "llmScore": 0.9
-      },
-      {
-        "id": 166,
-        "score": 0.6871,
-        "algoScore": 0.318,
+        "score": 0.6857,
+        "algoScore": 0.3159,
         "llmScore": 0.8
       }
     ],
@@ -1628,61 +1628,55 @@
         "llmScore": 1
       },
       {
+        "id": 103,
+        "score": 0.991,
+        "algoScore": 0.6382,
+        "llmScore": 1
+      },
+      {
         "id": 161,
         "score": 0.8711,
         "algoScore": 0.5404,
         "llmScore": 0.9
       },
       {
-        "id": 103,
-        "score": 0.871,
-        "algoScore": 0.6382,
-        "llmScore": 0.8
-      },
-      {
-        "id": 178,
-        "score": 0.7036,
-        "algoScore": 0.3649,
-        "llmScore": 0.8
+        "id": 306,
+        "score": 0.8649,
+        "algoScore": 0.5302,
+        "llmScore": 0.9
       }
     ],
     "74": [
       {
         "id": 178,
         "score": 1,
-        "algoScore": 0.5735,
+        "algoScore": 0.5738,
         "llmScore": 1
       },
       {
         "id": 20,
-        "score": 0.8132,
-        "algoScore": 0.4777,
+        "score": 0.7949,
+        "algoScore": 0.4778,
         "llmScore": 0.8
       },
       {
         "id": 73,
-        "score": 0.7768,
-        "algoScore": 0.3396,
-        "llmScore": 0.9
+        "score": 0.7927,
+        "algoScore": 0.3398,
+        "llmScore": 1
       },
       {
         "id": 161,
-        "score": 0.7721,
-        "algoScore": 0.3328,
+        "score": 0.7266,
+        "algoScore": 0.3329,
         "llmScore": 0.9
       }
     ],
     "75": [
       {
-        "id": 349,
-        "score": 0.9929,
-        "algoScore": 0.5031,
-        "llmScore": 1
-      },
-      {
         "id": 325,
         "score": 0.9334,
-        "algoScore": 0.5037,
+        "algoScore": 0.5038,
         "llmScore": 0.9
       },
       {
@@ -1692,7 +1686,13 @@
         "llmScore": 0.8
       },
       {
-        "id": 27,
+        "id": 72,
+        "score": 0.7267,
+        "algoScore": 0.3159,
+        "llmScore": 0.8
+      },
+      {
+        "id": 6,
         "score": 0.6,
         "algoScore": 0,
         "llmScore": 1
@@ -1700,53 +1700,53 @@
     ],
     "76": [
       {
-        "id": 325,
-        "score": 0.7028,
-        "algoScore": 0.3368,
-        "llmScore": 0.8
+        "id": 358,
+        "score": 0.8743,
+        "algoScore": 0.5054,
+        "llmScore": 0.9
+      },
+      {
+        "id": 352,
+        "score": 0.8721,
+        "algoScore": 0.502,
+        "llmScore": 0.9
+      },
+      {
+        "id": 6,
+        "score": 0.8654,
+        "algoScore": 0.4012,
+        "llmScore": 1
       },
       {
         "id": 72,
         "score": 0.6,
         "algoScore": 0,
         "llmScore": 1
-      },
-      {
-        "id": 86,
-        "score": 0.54,
-        "algoScore": 0,
-        "llmScore": 0.9
-      },
-      {
-        "id": 166,
-        "score": 0.54,
-        "algoScore": 0,
-        "llmScore": 0.9
       }
     ],
     "79": [
       {
-        "id": 22,
-        "score": 0.8539,
-        "algoScore": 0.2185,
-        "llmScore": 1
-      },
-      {
-        "id": 168,
-        "score": 0.7646,
-        "algoScore": 0.1934,
-        "llmScore": 0.9
-      },
-      {
-        "id": 214,
-        "score": 0.7044,
-        "algoScore": 0.1931,
+        "id": 112,
+        "score": 0.88,
+        "algoScore": 0.3444,
         "llmScore": 0.8
       },
       {
-        "id": 73,
-        "score": 0.54,
-        "algoScore": 0,
+        "id": 168,
+        "score": 0.8247,
+        "algoScore": 0.1934,
+        "llmScore": 1
+      },
+      {
+        "id": 214,
+        "score": 0.8242,
+        "algoScore": 0.193,
+        "llmScore": 1
+      },
+      {
+        "id": 22,
+        "score": 0.7937,
+        "algoScore": 0.2185,
         "llmScore": 0.9
       }
     ],
@@ -1779,15 +1779,15 @@
     "82": [
       {
         "id": 19,
-        "score": 0.8771,
-        "algoScore": 0.6094,
-        "llmScore": 0.8
+        "score": 0.9371,
+        "algoScore": 0.6095,
+        "llmScore": 0.9
       },
       {
-        "id": 5,
-        "score": 0.8712,
-        "algoScore": 0.6003,
-        "llmScore": 0.8
+        "id": 72,
+        "score": 0.82,
+        "algoScore": 0.6139,
+        "llmScore": 0.7
       },
       {
         "id": 86,
@@ -1797,18 +1797,12 @@
       },
       {
         "id": 177,
-        "score": 0.7384,
+        "score": 0.6784,
         "algoScore": 0.3045,
-        "llmScore": 0.9
+        "llmScore": 0.8
       }
     ],
     "83": [
-      {
-        "id": 27,
-        "score": 0.6,
-        "algoScore": 0,
-        "llmScore": 1
-      },
       {
         "id": 86,
         "score": 0.6,
@@ -1817,12 +1811,18 @@
       },
       {
         "id": 52,
+        "score": 0.6,
+        "algoScore": 0,
+        "llmScore": 1
+      },
+      {
+        "id": 82,
         "score": 0.54,
         "algoScore": 0,
         "llmScore": 0.9
       },
       {
-        "id": 38,
+        "id": 48,
         "score": 0.54,
         "algoScore": 0,
         "llmScore": 0.9
@@ -1831,24 +1831,24 @@
     "84": [
       {
         "id": 76,
-        "score": 0.8098,
+        "score": 0.7498,
         "algoScore": 0.3234,
+        "llmScore": 0.9
+      },
+      {
+        "id": 308,
+        "score": 0.6,
+        "algoScore": 0,
         "llmScore": 1
       },
       {
-        "id": 177,
+        "id": 194,
         "score": 0.54,
         "algoScore": 0,
         "llmScore": 0.9
       },
       {
-        "id": 372,
-        "score": 0.54,
-        "algoScore": 0,
-        "llmScore": 0.9
-      },
-      {
-        "id": 373,
+        "id": 340,
         "score": 0.54,
         "algoScore": 0,
         "llmScore": 0.9
@@ -1856,7 +1856,19 @@
     ],
     "85": [
       {
+        "id": 15,
+        "score": 0.8844,
+        "algoScore": 0.5181,
+        "llmScore": 0.9
+      },
+      {
         "id": 34,
+        "score": 0.6,
+        "algoScore": 0,
+        "llmScore": 1
+      },
+      {
+        "id": 7,
         "score": 0.6,
         "algoScore": 0,
         "llmScore": 1
@@ -1866,58 +1878,46 @@
         "score": 0.54,
         "algoScore": 0,
         "llmScore": 0.9
-      },
-      {
-        "id": 7,
-        "score": 0.54,
-        "algoScore": 0,
-        "llmScore": 0.9
-      },
-      {
-        "id": 52,
-        "score": 0.48,
-        "algoScore": 0,
-        "llmScore": 0.8
       }
     ],
     "86": [
       {
-        "id": 177,
-        "score": 0.9957,
-        "algoScore": 0.5138,
-        "llmScore": 1
-      },
-      {
-        "id": 72,
-        "score": 0.9176,
-        "algoScore": 0.4124,
+        "id": 7,
+        "score": 0.9879,
+        "algoScore": 0.5038,
         "llmScore": 1
       },
       {
         "id": 166,
-        "score": 0.88,
-        "algoScore": 0.5194,
-        "llmScore": 0.8
+        "score": 0.94,
+        "algoScore": 0.5195,
+        "llmScore": 0.9
       },
       {
-        "id": 325,
-        "score": 0.816,
-        "algoScore": 0.5142,
-        "llmScore": 0.7
+        "id": 177,
+        "score": 0.9356,
+        "algoScore": 0.5138,
+        "llmScore": 0.9
+      },
+      {
+        "id": 72,
+        "score": 0.9176,
+        "algoScore": 0.4125,
+        "llmScore": 1
       }
     ],
     "87": [
       {
-        "id": 46,
-        "score": 0.6817,
-        "algoScore": 0.1609,
+        "id": 83,
+        "score": 0.8081,
+        "algoScore": 0.3044,
         "llmScore": 0.9
       },
       {
-        "id": 376,
-        "score": 0.6466,
-        "algoScore": 0.1892,
-        "llmScore": 0.8
+        "id": 46,
+        "score": 0.7417,
+        "algoScore": 0.1609,
+        "llmScore": 1
       },
       {
         "id": 48,
@@ -1926,50 +1926,44 @@
         "llmScore": 1
       },
       {
-        "id": 167,
-        "score": 0.48,
+        "id": 208,
+        "score": 0.54,
         "algoScore": 0,
-        "llmScore": 0.8
+        "llmScore": 0.9
       }
     ],
     "88": [
       {
-        "id": 85,
-        "score": 0.9898,
-        "algoScore": 0.5008,
-        "llmScore": 0.9
+        "id": 89,
+        "score": 0.8732,
+        "algoScore": 0.5055,
+        "llmScore": 0.8
       },
       {
-        "id": 90,
-        "score": 0.9333,
-        "algoScore": 0.5139,
+        "id": 83,
+        "score": 0.8714,
+        "algoScore": 0.5031,
         "llmScore": 0.8
       },
       {
         "id": 5,
         "score": 0.6,
         "algoScore": 0,
-        "llmScore": 0.9
+        "llmScore": 1
       },
       {
-        "id": 19,
-        "score": 0.6,
-        "algoScore": 0,
-        "llmScore": 0.9
+        "id": 6,
+        "score": 0.596,
+        "algoScore": 0.2263,
+        "llmScore": 0.7
       }
     ],
     "89": [
       {
-        "id": 212,
-        "score": 0.7495,
-        "algoScore": 0.3152,
-        "llmScore": 0.9
-      },
-      {
-        "id": 50,
-        "score": 0.6,
-        "algoScore": 0,
-        "llmScore": 1
+        "id": 88,
+        "score": 0.816,
+        "algoScore": 0.5055,
+        "llmScore": 0.8
       },
       {
         "id": 197,
@@ -1982,41 +1976,41 @@
         "score": 0.54,
         "algoScore": 0,
         "llmScore": 0.9
+      },
+      {
+        "id": 108,
+        "score": 0.54,
+        "algoScore": 0,
+        "llmScore": 0.9
       }
     ],
     "90": [
       {
-        "id": 85,
-        "score": 0.8719,
-        "algoScore": 0.5096,
-        "llmScore": 0.8
-      },
-      {
         "id": 89,
-        "score": 0.8095,
-        "algoScore": 0.5064,
-        "llmScore": 0.7
+        "score": 0.9293,
+        "algoScore": 0.5065,
+        "llmScore": 0.9
       },
       {
         "id": 212,
         "score": 0.7783,
-        "algoScore": 0.3098,
+        "algoScore": 0.31,
         "llmScore": 0.9
       },
       {
-        "id": 39,
+        "id": 86,
         "score": 0.6,
         "algoScore": 0,
         "llmScore": 1
+      },
+      {
+        "id": 52,
+        "score": 0.54,
+        "algoScore": 0,
+        "llmScore": 0.9
       }
     ],
     "91": [
-      {
-        "id": 257,
-        "score": 0.8423,
-        "algoScore": 0.5531,
-        "llmScore": 0.8
-      },
       {
         "id": 225,
         "score": 0.82,
@@ -2024,127 +2018,139 @@
         "llmScore": 0.7
       },
       {
-        "id": 325,
-        "score": 0.6066,
-        "algoScore": 0.3764,
-        "llmScore": 0.6
-      },
-      {
-        "id": 341,
+        "id": 111,
         "score": 0.6,
         "algoScore": 0,
         "llmScore": 1
-      }
-    ],
-    "92": [
+      },
       {
-        "id": 166,
-        "score": 0.8802,
-        "algoScore": 0.2493,
+        "id": 278,
+        "score": 0.6,
+        "algoScore": 0,
         "llmScore": 1
       },
       {
-        "id": 2,
-        "score": 0.88,
-        "algoScore": 0.3559,
-        "llmScore": 0.8
-      },
-      {
-        "id": 257,
-        "score": 0.8559,
-        "algoScore": 0.2277,
-        "llmScore": 1
-      },
-      {
-        "id": 225,
-        "score": 0.7348,
-        "algoScore": 0.2267,
-        "llmScore": 0.8
-      }
-    ],
-    "93": [
-      {
-        "id": 247,
-        "score": 0.9156,
-        "algoScore": 0.575,
-        "llmScore": 0.9
-      },
-      {
-        "id": 167,
-        "score": 0.8473,
-        "algoScore": 0.4704,
-        "llmScore": 0.9
-      },
-      {
-        "id": 168,
-        "score": 0.8473,
-        "algoScore": 0.4703,
-        "llmScore": 0.9
-      },
-      {
-        "id": 109,
-        "score": 0.8159,
-        "algoScore": 0.5142,
-        "llmScore": 0.8
-      }
-    ],
-    "95": [
-      {
-        "id": 257,
-        "score": 0.8526,
-        "algoScore": 0.2211,
-        "llmScore": 1
-      },
-      {
-        "id": 325,
-        "score": 0.7658,
-        "algoScore": 0.1976,
-        "llmScore": 0.9
-      },
-      {
-        "id": 217,
-        "score": 0.6526,
-        "algoScore": 0.2035,
-        "llmScore": 0.7
-      },
-      {
-        "id": 349,
+        "id": 112,
         "score": 0.54,
         "algoScore": 0,
         "llmScore": 0.9
       }
     ],
-    "103": [
+    "92": [
       {
-        "id": 73,
+        "id": 2,
         "score": 0.94,
-        "algoScore": 0.6382,
+        "algoScore": 0.356,
         "llmScore": 0.9
       },
       {
-        "id": 336,
-        "score": 0.8969,
-        "algoScore": 0.4736,
+        "id": 225,
+        "score": 0.8548,
+        "algoScore": 0.2267,
+        "llmScore": 1
+      },
+      {
+        "id": 166,
+        "score": 0.7603,
+        "algoScore": 0.2494,
+        "llmScore": 0.8
+      },
+      {
+        "id": 12,
+        "score": 0.6,
+        "algoScore": 0,
+        "llmScore": 1
+      }
+    ],
+    "93": [
+      {
+        "id": 247,
+        "score": 0.9758,
+        "algoScore": 0.575,
+        "llmScore": 1
+      },
+      {
+        "id": 249,
+        "score": 0.8768,
+        "algoScore": 0.6071,
+        "llmScore": 0.8
+      },
+      {
+        "id": 338,
+        "score": 0.8737,
+        "algoScore": 0.5106,
+        "llmScore": 0.9
+      },
+      {
+        "id": 22,
+        "score": 0.6,
+        "algoScore": 0,
+        "llmScore": 1
+      }
+    ],
+    "95": [
+      {
+        "id": 257,
+        "score": 0.8527,
+        "algoScore": 0.2211,
+        "llmScore": 1
+      },
+      {
+        "id": 325,
+        "score": 0.8259,
+        "algoScore": 0.1976,
+        "llmScore": 1
+      },
+      {
+        "id": 217,
+        "score": 0.7727,
+        "algoScore": 0.2036,
+        "llmScore": 0.9
+      },
+      {
+        "id": 349,
+        "score": 0.6,
+        "algoScore": 0,
+        "llmScore": 1
+      }
+    ],
+    "103": [
+      {
+        "id": 73,
+        "score": 1,
+        "algoScore": 0.6382,
         "llmScore": 1
       },
       {
         "id": 306,
-        "score": 0.8763,
-        "algoScore": 0.5366,
-        "llmScore": 0.9
+        "score": 0.9034,
+        "algoScore": 0.5365,
+        "llmScore": 1
       },
       {
-        "id": 20,
-        "score": 0.8476,
-        "algoScore": 0.4907,
-        "llmScore": 0.9
+        "id": 161,
+        "score": 0.8982,
+        "algoScore": 0.531,
+        "llmScore": 1
+      },
+      {
+        "id": 336,
+        "score": 0.8437,
+        "algoScore": 0.4736,
+        "llmScore": 1
       }
     ],
     "104": [
       {
+        "id": 273,
+        "score": 0.8915,
+        "algoScore": 0.4518,
+        "llmScore": 0.9
+      },
+      {
         "id": 251,
         "score": 0.8795,
-        "algoScore": 0.5134,
+        "algoScore": 0.5135,
         "llmScore": 0.8
       },
       {
@@ -2152,12 +2158,6 @@
         "score": 0.8562,
         "algoScore": 0.3293,
         "llmScore": 1
-      },
-      {
-        "id": 273,
-        "score": 0.8316,
-        "algoScore": 0.4519,
-        "llmScore": 0.8
       },
       {
         "id": 161,
@@ -2169,20 +2169,20 @@
     "105": [
       {
         "id": 172,
-        "score": 0.9299,
+        "score": 0.9899,
         "algoScore": 0.3,
-        "llmScore": 0.9
+        "llmScore": 1
       },
       {
         "id": 188,
-        "score": 0.8675,
-        "algoScore": 0.252,
+        "score": 0.8677,
+        "algoScore": 0.2521,
         "llmScore": 0.9
       },
       {
         "id": 74,
-        "score": 0.845,
-        "algoScore": 0.1885,
+        "score": 0.8452,
+        "algoScore": 0.1887,
         "llmScore": 1
       },
       {
@@ -2196,25 +2196,25 @@
       {
         "id": 107,
         "score": 1,
-        "algoScore": 0.5605,
+        "algoScore": 0.5606,
         "llmScore": 1
       },
       {
         "id": 278,
         "score": 0.8702,
-        "algoScore": 0.4627,
+        "algoScore": 0.4628,
         "llmScore": 0.9
       },
       {
         "id": 302,
-        "score": 0.7062,
-        "algoScore": 0.317,
-        "llmScore": 0.8
+        "score": 0.7662,
+        "algoScore": 0.3171,
+        "llmScore": 0.9
       },
       {
         "id": 341,
         "score": 0.6746,
-        "algoScore": 0.1886,
+        "algoScore": 0.1887,
         "llmScore": 0.9
       }
     ],
@@ -2222,13 +2222,13 @@
       {
         "id": 106,
         "score": 1,
-        "algoScore": 0.5605,
+        "algoScore": 0.5606,
         "llmScore": 1
       },
       {
         "id": 278,
-        "score": 0.8653,
-        "algoScore": 0.4557,
+        "score": 0.8652,
+        "algoScore": 0.4558,
         "llmScore": 0.9
       },
       {
@@ -2238,88 +2238,88 @@
         "llmScore": 0.8
       },
       {
-        "id": 341,
-        "score": 0.677,
-        "algoScore": 0.1919,
+        "id": 182,
+        "score": 0.54,
+        "algoScore": 0,
         "llmScore": 0.9
       }
     ],
     "108": [
       {
         "id": 200,
-        "score": 0.9265,
-        "algoScore": 0.5106,
-        "llmScore": 0.9
+        "score": 0.9888,
+        "algoScore": 0.5107,
+        "llmScore": 1
       },
       {
         "id": 197,
-        "score": 0.8589,
+        "score": 0.9212,
         "algoScore": 0.5007,
+        "llmScore": 0.9
+      },
+      {
+        "id": 177,
+        "score": 0.8671,
+        "algoScore": 0.5085,
         "llmScore": 0.8
       },
       {
         "id": 86,
-        "score": 0.8026,
-        "algoScore": 0.5056,
+        "score": 0.805,
+        "algoScore": 0.5057,
         "llmScore": 0.7
-      },
-      {
-        "id": 50,
-        "score": 0.6,
-        "algoScore": 0,
-        "llmScore": 1
       }
     ],
     "109": [
       {
-        "id": 93,
-        "score": 0.8712,
-        "algoScore": 0.5142,
-        "llmScore": 0.8
+        "id": 338,
+        "score": 0.923,
+        "algoScore": 0.5031,
+        "llmScore": 0.9
       },
       {
         "id": 303,
-        "score": 0.8604,
+        "score": 0.9206,
         "algoScore": 0.5,
+        "llmScore": 0.9
+      },
+      {
+        "id": 241,
+        "score": 0.8416,
+        "algoScore": 0.475,
         "llmScore": 0.8
       },
       {
-        "id": 222,
-        "score": 0.811,
-        "algoScore": 0.5139,
-        "llmScore": 0.7
-      },
-      {
-        "id": 338,
-        "score": 0.8027,
-        "algoScore": 0.5031,
-        "llmScore": 0.7
+        "id": 240,
+        "score": 0.7627,
+        "algoScore": 0.3714,
+        "llmScore": 0.8
       }
     ],
     "110": [
       {
+        "id": 237,
+        "score": 0.9229,
+        "algoScore": 0.4194,
+        "llmScore": 0.9
+      },
+      {
         "id": 93,
-        "score": 0.9087,
-        "algoScore": 0.3379,
+        "score": 0.9088,
+        "algoScore": 0.3381,
         "llmScore": 1
+      },
+      {
+        "id": 240,
+        "score": 0.8992,
+        "algoScore": 0.3933,
+        "llmScore": 0.9
       },
       {
         "id": 214,
         "score": 0.88,
-        "algoScore": 0.4379,
+        "algoScore": 0.4381,
         "llmScore": 0.8
-      },
-      {
-        "id": 213,
-        "score": 0.8794,
-        "algoScore": 0.4373,
-        "llmScore": 0.8
-      },
-      {
-        "id": 237,
-        "score": 0.803,
-        "algoScore": 0.4193,
-        "llmScore": 0.7
       }
     ],
     "111": [
@@ -2331,21 +2331,21 @@
       },
       {
         "id": 91,
-        "score": 0.7814,
+        "score": 0.8414,
         "algoScore": 0.3634,
+        "llmScore": 1
+      },
+      {
+        "id": 257,
+        "score": 0.707,
+        "algoScore": 0.3417,
+        "llmScore": 0.8
+      },
+      {
+        "id": 278,
+        "score": 0.54,
+        "algoScore": 0,
         "llmScore": 0.9
-      },
-      {
-        "id": 114,
-        "score": 0.699,
-        "algoScore": 0.5105,
-        "llmScore": 0.6
-      },
-      {
-        "id": 225,
-        "score": 0.6625,
-        "algoScore": 0.3651,
-        "llmScore": 0.7
       }
     ],
     "112": [
@@ -2356,19 +2356,19 @@
         "llmScore": 1
       },
       {
-        "id": 257,
-        "score": 0.6455,
-        "algoScore": 0.3395,
-        "llmScore": 0.7
+        "id": 91,
+        "score": 0.7823,
+        "algoScore": 0.3648,
+        "llmScore": 0.9
       },
       {
-        "id": 87,
+        "id": 218,
         "score": 0.54,
         "algoScore": 0,
         "llmScore": 0.9
       },
       {
-        "id": 48,
+        "id": 58,
         "score": 0.54,
         "algoScore": 0,
         "llmScore": 0.9
@@ -2377,24 +2377,24 @@
     "113": [
       {
         "id": 366,
-        "score": 0.9271,
-        "algoScore": 0.5114,
+        "score": 0.9294,
+        "algoScore": 0.5115,
         "llmScore": 0.9
       },
       {
         "id": 2,
-        "score": 0.8339,
-        "algoScore": 0.309,
+        "score": 0.8353,
+        "algoScore": 0.3091,
         "llmScore": 1
       },
       {
-        "id": 39,
+        "id": 53,
         "score": 0.6,
         "algoScore": 0,
         "llmScore": 1
       },
       {
-        "id": 53,
+        "id": 37,
         "score": 0.54,
         "algoScore": 0,
         "llmScore": 0.9
@@ -2410,7 +2410,7 @@
       {
         "id": 257,
         "score": 0.7803,
-        "algoScore": 0.4523,
+        "algoScore": 0.4524,
         "llmScore": 0.8
       },
       {
@@ -2420,50 +2420,44 @@
         "llmScore": 0.7
       },
       {
-        "id": 112,
-        "score": 0.727,
-        "algoScore": 0.4625,
-        "llmScore": 0.7
+        "id": 325,
+        "score": 0.6676,
+        "algoScore": 0.2826,
+        "llmScore": 0.8
       }
     ],
     "116": [
       {
-        "id": 109,
-        "score": 0.88,
-        "algoScore": 0.5,
-        "llmScore": 0.8
-      },
-      {
         "id": 182,
-        "score": 0.88,
+        "score": 1,
         "algoScore": 0.5,
-        "llmScore": 0.8
+        "llmScore": 0.9
       },
       {
         "id": 208,
-        "score": 0.88,
+        "score": 1,
         "algoScore": 0.5,
-        "llmScore": 0.8
+        "llmScore": 0.9
       },
       {
         "id": 167,
-        "score": 0.83,
+        "score": 0.8233,
         "algoScore": 0.3625,
+        "llmScore": 0.8
+      },
+      {
+        "id": 342,
+        "score": 0.6,
+        "algoScore": 0,
         "llmScore": 0.9
       }
     ],
     "154": [
       {
-        "id": 157,
-        "score": 0.9484,
-        "algoScore": 0.3465,
-        "llmScore": 1
-      },
-      {
         "id": 362,
-        "score": 0.8256,
+        "score": 0.8856,
         "algoScore": 0.2841,
-        "llmScore": 0.9
+        "llmScore": 1
       },
       {
         "id": 208,
@@ -2472,7 +2466,13 @@
         "llmScore": 0.9
       },
       {
-        "id": 182,
+        "id": 218,
+        "score": 0.6,
+        "algoScore": 0,
+        "llmScore": 1
+      },
+      {
+        "id": 245,
         "score": 0.6,
         "algoScore": 0,
         "llmScore": 1
@@ -2480,16 +2480,10 @@
     ],
     "155": [
       {
-        "id": 3,
-        "score": 0.7008,
-        "algoScore": 0.276,
+        "id": 302,
+        "score": 0.7054,
+        "algoScore": 0.2817,
         "llmScore": 0.8
-      },
-      {
-        "id": 16,
-        "score": 0.64,
-        "algoScore": 0.275,
-        "llmScore": 0.7
       },
       {
         "id": 156,
@@ -2502,26 +2496,32 @@
         "score": 0.54,
         "algoScore": 0,
         "llmScore": 0.9
+      },
+      {
+        "id": 113,
+        "score": 0.48,
+        "algoScore": 0,
+        "llmScore": 0.8
       }
     ],
     "156": [
       {
-        "id": 302,
-        "score": 0.9,
-        "algoScore": 0.225,
-        "llmScore": 1
-      },
-      {
-        "id": 322,
-        "score": 0.82,
-        "algoScore": 0.3,
-        "llmScore": 0.7
-      },
-      {
         "id": 238,
-        "score": 0.72,
+        "score": 0.84,
         "algoScore": 0.225,
-        "llmScore": 0.7
+        "llmScore": 0.9
+      },
+      {
+        "id": 302,
+        "score": 0.84,
+        "algoScore": 0.225,
+        "llmScore": 0.9
+      },
+      {
+        "id": 194,
+        "score": 0.78,
+        "algoScore": 0.225,
+        "llmScore": 0.8
       },
       {
         "id": 155,
@@ -2533,131 +2533,131 @@
     "157": [
       {
         "id": 197,
-        "score": 0.94,
-        "algoScore": 0.5348,
-        "llmScore": 0.9
+        "score": 0.9333,
+        "algoScore": 0.5349,
+        "llmScore": 0.8
       },
       {
         "id": 154,
         "score": 0.8591,
         "algoScore": 0.3465,
-        "llmScore": 1
+        "llmScore": 0.9
       },
       {
-        "id": 177,
-        "score": 0.7948,
-        "algoScore": 0.5011,
-        "llmScore": 0.7
-      },
-      {
-        "id": 376,
-        "score": 0.6,
+        "id": 218,
+        "score": 0.5333,
         "algoScore": 0,
-        "llmScore": 1
+        "llmScore": 0.8
+      },
+      {
+        "id": 222,
+        "score": 0.5333,
+        "algoScore": 0,
+        "llmScore": 0.8
       }
     ],
     "160": [
       {
         "id": 238,
-        "score": 0.82,
+        "score": 0.94,
         "algoScore": 0.5,
-        "llmScore": 0.7
+        "llmScore": 0.9
       },
       {
-        "id": 182,
-        "score": 0.7,
-        "algoScore": 0.275,
+        "id": 194,
+        "score": 0.88,
+        "algoScore": 0.5,
         "llmScore": 0.8
       },
       {
-        "id": 61,
-        "score": 0.6,
-        "algoScore": 0,
+        "id": 182,
+        "score": 0.82,
+        "algoScore": 0.275,
         "llmScore": 1
       },
       {
-        "id": 106,
-        "score": 0.54,
-        "algoScore": 0,
-        "llmScore": 0.9
+        "id": 91,
+        "score": 0.7,
+        "algoScore": 0.275,
+        "llmScore": 0.8
       }
     ],
     "161": [
       {
         "id": 73,
-        "score": 0.94,
+        "score": 1,
         "algoScore": 0.5404,
-        "llmScore": 0.9
-      },
-      {
-        "id": 103,
-        "score": 0.8131,
-        "algoScore": 0.531,
-        "llmScore": 0.7
-      },
-      {
-        "id": 172,
-        "score": 0.7665,
-        "algoScore": 0.225,
         "llmScore": 1
       },
       {
-        "id": 20,
-        "score": 0.7018,
-        "algoScore": 0.3807,
-        "llmScore": 0.7
+        "id": 104,
+        "score": 0.821,
+        "algoScore": 0.2985,
+        "llmScore": 1
+      },
+      {
+        "id": 178,
+        "score": 0.7963,
+        "algoScore": 0.3462,
+        "llmScore": 0.9
+      },
+      {
+        "id": 74,
+        "score": 0.7865,
+        "algoScore": 0.3329,
+        "llmScore": 0.9
       }
     ],
     "162": [
       {
         "id": 185,
-        "score": 0.94,
-        "algoScore": 0.5305,
-        "llmScore": 0.9
+        "score": 0.88,
+        "algoScore": 0.5306,
+        "llmScore": 0.8
       },
       {
-        "id": 188,
-        "score": 0.7791,
-        "algoScore": 0.3172,
-        "llmScore": 0.9
-      },
-      {
-        "id": 73,
+        "id": 6,
         "score": 0.6,
         "algoScore": 0,
         "llmScore": 1
       },
       {
-        "id": 161,
-        "score": 0.48,
+        "id": 9,
+        "score": 0.54,
         "algoScore": 0,
-        "llmScore": 0.8
+        "llmScore": 0.9
+      },
+      {
+        "id": 5,
+        "score": 0.54,
+        "algoScore": 0,
+        "llmScore": 0.9
       }
     ],
     "166": [
       {
         "id": 358,
-        "score": 0.974,
+        "score": 0.9739,
         "algoScore": 0.575,
         "llmScore": 1
       },
       {
         "id": 349,
-        "score": 0.8727,
-        "algoScore": 0.5115,
-        "llmScore": 0.9
+        "score": 0.9327,
+        "algoScore": 0.5116,
+        "llmScore": 1
       },
       {
         "id": 177,
-        "score": 0.82,
-        "algoScore": 0.615,
-        "llmScore": 0.7
+        "score": 0.88,
+        "algoScore": 0.6151,
+        "llmScore": 0.8
       },
       {
         "id": 86,
-        "score": 0.8178,
-        "algoScore": 0.5194,
-        "llmScore": 0.8
+        "score": 0.8779,
+        "algoScore": 0.5195,
+        "llmScore": 0.9
       }
     ],
     "167": [
@@ -2674,16 +2674,16 @@
         "llmScore": 0.9
       },
       {
-        "id": 93,
-        "score": 0.7173,
-        "algoScore": 0.4704,
-        "llmScore": 0.7
+        "id": 223,
+        "score": 0.8457,
+        "algoScore": 0.4836,
+        "llmScore": 0.9
       },
       {
-        "id": 214,
-        "score": 0.54,
-        "algoScore": 0,
-        "llmScore": 0.9
+        "id": 93,
+        "score": 0.7773,
+        "algoScore": 0.4703,
+        "llmScore": 0.8
       }
     ],
     "168": [
@@ -2695,29 +2695,29 @@
       },
       {
         "id": 214,
-        "score": 0.8016,
+        "score": 0.8616,
         "algoScore": 0.5088,
-        "llmScore": 0.8
-      },
-      {
-        "id": 93,
-        "score": 0.7173,
-        "algoScore": 0.4703,
-        "llmScore": 0.7
-      },
-      {
-        "id": 22,
-        "score": 0.54,
-        "algoScore": 0,
         "llmScore": 0.9
+      },
+      {
+        "id": 223,
+        "score": 0.8456,
+        "algoScore": 0.4835,
+        "llmScore": 0.9
+      },
+      {
+        "id": 208,
+        "score": 0.7203,
+        "algoScore": 0.3801,
+        "llmScore": 0.8
       }
     ],
     "169": [
       {
         "id": 16,
-        "score": 1,
+        "score": 0.82,
         "algoScore": 0.65,
-        "llmScore": 1
+        "llmScore": 0.7
       },
       {
         "id": 218,
@@ -2726,13 +2726,13 @@
         "llmScore": 0.8
       },
       {
-        "id": 341,
-        "score": 0.6221,
-        "algoScore": 0.3284,
-        "llmScore": 0.7
+        "id": 384,
+        "score": 0.6,
+        "algoScore": 0,
+        "llmScore": 1
       },
       {
-        "id": 111,
+        "id": 113,
         "score": 0.54,
         "algoScore": 0,
         "llmScore": 0.9
@@ -2746,12 +2746,6 @@
         "llmScore": 0.9
       },
       {
-        "id": 185,
-        "score": 0.764,
-        "algoScore": 0.28,
-        "llmScore": 0.9
-      },
-      {
         "id": 161,
         "score": 0.6,
         "algoScore": 0,
@@ -2759,17 +2753,23 @@
       },
       {
         "id": 73,
-        "score": 0.48,
+        "score": 0.6,
         "algoScore": 0,
-        "llmScore": 0.8
+        "llmScore": 1
+      },
+      {
+        "id": 74,
+        "score": 0.54,
+        "algoScore": 0,
+        "llmScore": 0.9
       }
     ],
     "177": [
       {
         "id": 166,
-        "score": 0.9362,
-        "algoScore": 0.615,
-        "llmScore": 0.9
+        "score": 0.9962,
+        "algoScore": 0.6151,
+        "llmScore": 1
       },
       {
         "id": 86,
@@ -2778,15 +2778,15 @@
         "llmScore": 1
       },
       {
-        "id": 349,
-        "score": 0.8647,
-        "algoScore": 0.5041,
-        "llmScore": 0.9
+        "id": 325,
+        "score": 0.9221,
+        "algoScore": 0.5,
+        "llmScore": 1
       },
       {
-        "id": 325,
-        "score": 0.8621,
-        "algoScore": 0.5,
+        "id": 82,
+        "score": 0.54,
+        "algoScore": 0,
         "llmScore": 0.9
       }
     ],
@@ -2794,34 +2794,34 @@
       {
         "id": 74,
         "score": 1,
-        "algoScore": 0.5735,
+        "algoScore": 0.5738,
         "llmScore": 1
       },
       {
-        "id": 20,
-        "score": 0.8637,
-        "algoScore": 0.4886,
-        "llmScore": 0.9
-      },
-      {
         "id": 73,
-        "score": 0.8127,
+        "score": 0.8085,
         "algoScore": 0.3649,
         "llmScore": 1
       },
       {
+        "id": 20,
+        "score": 0.8018,
+        "algoScore": 0.4884,
+        "llmScore": 0.8
+      },
+      {
         "id": 161,
-        "score": 0.7359,
-        "algoScore": 0.3463,
+        "score": 0.7314,
+        "algoScore": 0.3462,
         "llmScore": 0.9
       }
     ],
     "182": [
       {
         "id": 208,
-        "score": 0.94,
+        "score": 1,
         "algoScore": 0.6252,
-        "llmScore": 0.9
+        "llmScore": 1
       },
       {
         "id": 116,
@@ -2830,13 +2830,13 @@
         "llmScore": 0.9
       },
       {
-        "id": 109,
-        "score": 0.806,
-        "algoScore": 0.5095,
-        "llmScore": 0.8
+        "id": 61,
+        "score": 0.6,
+        "algoScore": 0,
+        "llmScore": 1
       },
       {
-        "id": 61,
+        "id": 362,
         "score": 0.6,
         "algoScore": 0,
         "llmScore": 1
@@ -2851,21 +2851,21 @@
       },
       {
         "id": 172,
-        "score": 0.6824,
+        "score": 0.7424,
         "algoScore": 0.28,
-        "llmScore": 0.9
+        "llmScore": 1
       },
       {
-        "id": 213,
-        "score": 0.5844,
-        "algoScore": 0.3232,
-        "llmScore": 0.7
+        "id": 161,
+        "score": 0.6,
+        "algoScore": 0,
+        "llmScore": 1
       },
       {
         "id": 73,
-        "score": 0.54,
+        "score": 0.6,
         "algoScore": 0,
-        "llmScore": 0.9
+        "llmScore": 1
       }
     ],
     "188": [
@@ -2882,13 +2882,13 @@
         "llmScore": 0.9
       },
       {
-        "id": 73,
+        "id": 161,
         "score": 0.54,
         "algoScore": 0,
         "llmScore": 0.9
       },
       {
-        "id": 161,
+        "id": 73,
         "score": 0.54,
         "algoScore": 0,
         "llmScore": 0.9
@@ -2898,34 +2898,34 @@
       {
         "id": 73,
         "score": 0.82,
-        "algoScore": 0.4891,
+        "algoScore": 0.4892,
         "llmScore": 0.7
       },
       {
-        "id": 161,
-        "score": 0.8193,
-        "algoScore": 0.4883,
-        "llmScore": 0.7
+        "id": 25,
+        "score": 0.6,
+        "algoScore": 0,
+        "llmScore": 1
       },
       {
-        "id": 20,
-        "score": 0.7533,
-        "algoScore": 0.3342,
-        "llmScore": 0.8
+        "id": 28,
+        "score": 0.54,
+        "algoScore": 0,
+        "llmScore": 0.9
       },
       {
-        "id": 242,
-        "score": 0.618,
-        "algoScore": 0.2421,
-        "llmScore": 0.7
+        "id": 29,
+        "score": 0.54,
+        "algoScore": 0,
+        "llmScore": 0.9
       }
     ],
     "194": [
       {
-        "id": 160,
-        "score": 0.6874,
-        "algoScore": 0.5,
-        "llmScore": 0.6
+        "id": 238,
+        "score": 0.88,
+        "algoScore": 0.6109,
+        "llmScore": 0.8
       },
       {
         "id": 308,
@@ -2940,7 +2940,7 @@
         "llmScore": 0.9
       },
       {
-        "id": 106,
+        "id": 16,
         "score": 0.48,
         "algoScore": 0,
         "llmScore": 0.8
@@ -2948,28 +2948,28 @@
     ],
     "197": [
       {
-        "id": 157,
-        "score": 0.9445,
-        "algoScore": 0.5348,
-        "llmScore": 1
-      },
-      {
         "id": 177,
         "score": 0.88,
         "algoScore": 0.621,
         "llmScore": 0.8
       },
       {
-        "id": 166,
-        "score": 0.8107,
-        "algoScore": 0.6066,
-        "llmScore": 0.7
+        "id": 200,
+        "score": 0.8673,
+        "algoScore": 0.6013,
+        "llmScore": 0.8
       },
       {
-        "id": 86,
-        "score": 0.8021,
-        "algoScore": 0.5,
-        "llmScore": 0.8
+        "id": 208,
+        "score": 0.7825,
+        "algoScore": 0.3766,
+        "llmScore": 0.9
+      },
+      {
+        "id": 370,
+        "score": 0.6,
+        "algoScore": 0,
+        "llmScore": 1
       }
     ],
     "200": [
@@ -2982,7 +2982,7 @@
       {
         "id": 108,
         "score": 0.934,
-        "algoScore": 0.5106,
+        "algoScore": 0.5107,
         "llmScore": 1
       },
       {
@@ -2993,9 +2993,9 @@
       },
       {
         "id": 50,
-        "score": 0.6,
+        "score": 0.54,
         "algoScore": 0,
-        "llmScore": 1
+        "llmScore": 0.9
       }
     ],
     "201": [
@@ -3006,30 +3006,36 @@
         "llmScore": 1
       },
       {
+        "id": 76,
+        "score": 0.7534,
+        "algoScore": 0.5098,
+        "llmScore": 0.7
+      },
+      {
         "id": 197,
-        "score": 0.6934,
+        "score": 0.7534,
         "algoScore": 0.3263,
-        "llmScore": 0.8
+        "llmScore": 0.9
       },
       {
         "id": 108,
-        "score": 0.54,
+        "score": 0.6,
         "algoScore": 0,
-        "llmScore": 0.9
-      },
-      {
-        "id": 50,
-        "score": 0.54,
-        "algoScore": 0,
-        "llmScore": 0.9
+        "llmScore": 1
       }
     ],
     "208": [
       {
         "id": 182,
-        "score": 0.94,
+        "score": 1,
         "algoScore": 0.6252,
-        "llmScore": 0.9
+        "llmScore": 1
+      },
+      {
+        "id": 245,
+        "score": 0.8161,
+        "algoScore": 0.5254,
+        "llmScore": 0.8
       },
       {
         "id": 116,
@@ -3038,39 +3044,33 @@
         "llmScore": 0.8
       },
       {
-        "id": 245,
-        "score": 0.7561,
-        "algoScore": 0.5253,
-        "llmScore": 0.7
-      },
-      {
-        "id": 109,
-        "score": 0.7399,
-        "algoScore": 0.5,
-        "llmScore": 0.7
+        "id": 61,
+        "score": 0.6,
+        "algoScore": 0,
+        "llmScore": 1
       }
     ],
     "212": [
       {
         "id": 90,
-        "score": 0.6848,
-        "algoScore": 0.3098,
-        "llmScore": 0.8
+        "score": 0.7449,
+        "algoScore": 0.31,
+        "llmScore": 0.9
       },
       {
-        "id": 36,
+        "id": 70,
         "score": 0.6,
         "algoScore": 0,
         "llmScore": 1
       },
       {
-        "id": 39,
-        "score": 0.6,
+        "id": 67,
+        "score": 0.54,
         "algoScore": 0,
-        "llmScore": 1
+        "llmScore": 0.9
       },
       {
-        "id": 48,
+        "id": 69,
         "score": 0.54,
         "algoScore": 0,
         "llmScore": 0.9
@@ -3080,14 +3080,14 @@
       {
         "id": 214,
         "score": 1,
-        "algoScore": 0.6268,
+        "algoScore": 0.6269,
         "llmScore": 1
       },
       {
-        "id": 185,
-        "score": 0.6863,
-        "algoScore": 0.3232,
-        "llmScore": 0.8
+        "id": 167,
+        "score": 0.8684,
+        "algoScore": 0.5146,
+        "llmScore": 0.9
       },
       {
         "id": 309,
@@ -3096,24 +3096,24 @@
         "llmScore": 1
       },
       {
-        "id": 73,
-        "score": 0.54,
+        "id": 307,
+        "score": 0.6,
         "algoScore": 0,
-        "llmScore": 0.9
+        "llmScore": 1
       }
     ],
     "214": [
       {
         "id": 213,
         "score": 1,
-        "algoScore": 0.6268,
+        "algoScore": 0.6269,
         "llmScore": 1
       },
       {
         "id": 168,
-        "score": 0.8047,
+        "score": 0.8647,
         "algoScore": 0.5088,
-        "llmScore": 0.8
+        "llmScore": 0.9
       },
       {
         "id": 309,
@@ -3122,7 +3122,7 @@
         "llmScore": 1
       },
       {
-        "id": 73,
+        "id": 307,
         "score": 0.54,
         "algoScore": 0,
         "llmScore": 0.9
@@ -3131,25 +3131,25 @@
     "216": [
       {
         "id": 109,
-        "score": 0.8752,
+        "score": 0.8751,
         "algoScore": 0.3212,
         "llmScore": 1
       },
       {
-        "id": 93,
-        "score": 0.805,
-        "algoScore": 0.3093,
-        "llmScore": 0.9
+        "id": 241,
+        "score": 0.8577,
+        "algoScore": 0.3008,
+        "llmScore": 1
       },
       {
         "id": 338,
-        "score": 0.7978,
+        "score": 0.7977,
         "algoScore": 0.3009,
         "llmScore": 0.9
       },
       {
         "id": 339,
-        "score": 0.7978,
+        "score": 0.7977,
         "algoScore": 0.3009,
         "llmScore": 0.9
       }
@@ -3157,50 +3157,50 @@
     "217": [
       {
         "id": 352,
-        "score": 0.952,
+        "score": 0.8921,
         "algoScore": 0.5322,
-        "llmScore": 1
+        "llmScore": 0.9
       },
       {
         "id": 325,
-        "score": 0.8195,
-        "algoScore": 0.3318,
+        "score": 0.8196,
+        "algoScore": 0.3319,
         "llmScore": 1
+      },
+      {
+        "id": 358,
+        "score": 0.8181,
+        "algoScore": 0.5111,
+        "llmScore": 0.8
       },
       {
         "id": 349,
         "score": 0.6,
         "algoScore": 0,
         "llmScore": 1
-      },
-      {
-        "id": 75,
-        "score": 0.54,
-        "algoScore": 0,
-        "llmScore": 0.9
       }
     ],
     "218": [
       {
         "id": 3,
-        "score": 1,
+        "score": 0.94,
         "algoScore": 0.502,
-        "llmScore": 1
-      },
-      {
-        "id": 16,
-        "score": 0.9396,
-        "algoScore": 0.5015,
         "llmScore": 0.9
       },
       {
-        "id": 257,
-        "score": 0.8042,
-        "algoScore": 0.4068,
-        "llmScore": 0.8
+        "id": 16,
+        "score": 0.9397,
+        "algoScore": 0.5016,
+        "llmScore": 0.9
       },
       {
         "id": 154,
+        "score": 0.6,
+        "algoScore": 0,
+        "llmScore": 1
+      },
+      {
+        "id": 87,
         "score": 0.54,
         "algoScore": 0,
         "llmScore": 0.9
@@ -3208,36 +3208,36 @@
     ],
     "222": [
       {
-        "id": 237,
-        "score": 0.8658,
-        "algoScore": 0.4253,
-        "llmScore": 1
+        "id": 303,
+        "score": 0.9396,
+        "algoScore": 0.6394,
+        "llmScore": 0.9
       },
       {
-        "id": 93,
-        "score": 0.8626,
-        "algoScore": 0.6123,
+        "id": 249,
+        "score": 0.92,
+        "algoScore": 0.6081,
+        "llmScore": 0.9
+      },
+      {
+        "id": 223,
+        "score": 0.88,
+        "algoScore": 0.6401,
         "llmScore": 0.8
       },
       {
-        "id": 167,
-        "score": 0.8338,
-        "algoScore": 0.4701,
-        "llmScore": 0.9
-      },
-      {
-        "id": 168,
-        "score": 0.8337,
-        "algoScore": 0.47,
-        "llmScore": 0.9
+        "id": 237,
+        "score": 0.8657,
+        "algoScore": 0.4252,
+        "llmScore": 1
       }
     ],
     "223": [
       {
         "id": 303,
-        "score": 0.94,
+        "score": 1,
         "algoScore": 0.778,
-        "llmScore": 0.9
+        "llmScore": 1
       },
       {
         "id": 167,
@@ -3252,62 +3252,62 @@
         "llmScore": 1
       },
       {
-        "id": 214,
-        "score": 0.7347,
-        "algoScore": 0.3787,
-        "llmScore": 0.9
+        "id": 222,
+        "score": 0.8091,
+        "algoScore": 0.6401,
+        "llmScore": 0.8
       }
     ],
     "224": [
+      {
+        "id": 257,
+        "score": 0.9549,
+        "algoScore": 0.55,
+        "llmScore": 1
+      },
+      {
+        "id": 225,
+        "score": 0.94,
+        "algoScore": 0.6199,
+        "llmScore": 0.9
+      },
+      {
+        "id": 230,
+        "score": 0.9271,
+        "algoScore": 0.6,
+        "llmScore": 0.9
+      },
       {
         "id": 114,
         "score": 0.8626,
         "algoScore": 0.5,
         "llmScore": 0.9
-      },
-      {
-        "id": 16,
-        "score": 0.6,
-        "algoScore": 0,
-        "llmScore": 1
-      },
-      {
-        "id": 3,
-        "score": 0.54,
-        "algoScore": 0,
-        "llmScore": 0.9
-      },
-      {
-        "id": 111,
-        "score": 0.54,
-        "algoScore": 0,
-        "llmScore": 0.9
       }
     ],
     "225": [
       {
+        "id": 91,
+        "score": 0.874,
+        "algoScore": 0.6106,
+        "llmScore": 0.8
+      },
+      {
         "id": 257,
-        "score": 0.8964,
+        "score": 0.8364,
         "algoScore": 0.5524,
-        "llmScore": 0.9
+        "llmScore": 0.8
       },
       {
-        "id": 325,
-        "score": 0.7887,
-        "algoScore": 0.3855,
-        "llmScore": 0.9
-      },
-      {
-        "id": 114,
-        "score": 0.7439,
-        "algoScore": 0.5019,
+        "id": 224,
+        "score": 0.82,
+        "algoScore": 0.6199,
         "llmScore": 0.7
       },
       {
-        "id": 92,
-        "score": 0.6,
-        "algoScore": 0,
-        "llmScore": 1
+        "id": 93,
+        "score": 0.7841,
+        "algoScore": 0.3783,
+        "llmScore": 0.9
       }
     ],
     "230": [
@@ -3318,12 +3318,6 @@
         "llmScore": 1
       },
       {
-        "id": 225,
-        "score": 0.76,
-        "algoScore": 0.6151,
-        "llmScore": 0.6
-      },
-      {
         "id": 49,
         "score": 0.54,
         "algoScore": 0,
@@ -3331,96 +3325,96 @@
       },
       {
         "id": 366,
-        "score": 0.48,
+        "score": 0.54,
         "algoScore": 0,
-        "llmScore": 0.8
+        "llmScore": 0.9
+      },
+      {
+        "id": 48,
+        "score": 0.54,
+        "algoScore": 0,
+        "llmScore": 0.9
       }
     ],
     "236": [
       {
+        "id": 214,
+        "score": 0.88,
+        "algoScore": 0.1237,
+        "llmScore": 0.8
+      },
+      {
         "id": 223,
-        "score": 0.8018,
+        "score": 0.8023,
         "algoScore": 0.0811,
         "llmScore": 0.9
       },
       {
+        "id": 303,
+        "score": 0.694,
+        "algoScore": 0.0662,
+        "llmScore": 0.8
+      },
+      {
         "id": 167,
-        "score": 0.6844,
+        "score": 0.6847,
         "algoScore": 0.0262,
         "llmScore": 1
-      },
-      {
-        "id": 168,
-        "score": 0.6,
-        "algoScore": 0,
-        "llmScore": 1
-      },
-      {
-        "id": 87,
-        "score": 0.48,
-        "algoScore": 0,
-        "llmScore": 0.8
       }
     ],
     "237": [
       {
-        "id": 168,
-        "score": 0.8629,
-        "algoScore": 0.5425,
+        "id": 240,
+        "score": 0.94,
+        "algoScore": 0.6719,
         "llmScore": 0.9
       },
       {
         "id": 222,
         "score": 0.8531,
-        "algoScore": 0.4253,
+        "algoScore": 0.4252,
         "llmScore": 1
       },
       {
         "id": 214,
         "score": 0.8083,
-        "algoScore": 0.5516,
+        "algoScore": 0.5514,
         "llmScore": 0.8
       },
       {
-        "id": 338,
-        "score": 0.7277,
-        "algoScore": 0.517,
-        "llmScore": 0.7
+        "id": 168,
+        "score": 0.8029,
+        "algoScore": 0.5425,
+        "llmScore": 0.8
       }
     ],
     "238": [
       {
+        "id": 194,
+        "score": 0.88,
+        "algoScore": 0.6109,
+        "llmScore": 0.8
+      },
+      {
+        "id": 113,
+        "score": 0.6713,
+        "algoScore": 0.2922,
+        "llmScore": 0.8
+      },
+      {
         "id": 322,
-        "score": 0.7421,
+        "score": 0.6221,
         "algoScore": 0.3086,
-        "llmScore": 0.9
+        "llmScore": 0.7
       },
       {
         "id": 341,
         "score": 0.6,
         "algoScore": 0,
         "llmScore": 1
-      },
-      {
-        "id": 366,
-        "score": 0.54,
-        "algoScore": 0,
-        "llmScore": 0.9
-      },
-      {
-        "id": 367,
-        "score": 0.54,
-        "algoScore": 0,
-        "llmScore": 0.9
       }
     ],
     "239": [
-      {
-        "id": 172,
-        "score": 0.7829,
-        "algoScore": 0.2125,
-        "llmScore": 0.9
-      },
       {
         "id": 185,
         "score": 0.6971,
@@ -3434,7 +3428,13 @@
         "llmScore": 1
       },
       {
-        "id": 73,
+        "id": 247,
+        "score": 0.54,
+        "algoScore": 0,
+        "llmScore": 0.9
+      },
+      {
+        "id": 93,
         "score": 0.54,
         "algoScore": 0,
         "llmScore": 0.9
@@ -3442,77 +3442,77 @@
     ],
     "240": [
       {
+        "id": 237,
+        "score": 0.94,
+        "algoScore": 0.6719,
+        "llmScore": 0.9
+      },
+      {
         "id": 338,
-        "score": 0.8378,
+        "score": 0.8978,
         "algoScore": 0.5003,
+        "llmScore": 1
+      },
+      {
+        "id": 241,
+        "score": 0.8079,
+        "algoScore": 0.45,
         "llmScore": 0.9
       },
       {
-        "id": 214,
-        "score": 0.7907,
-        "algoScore": 0.522,
+        "id": 222,
+        "score": 0.7451,
+        "algoScore": 0.4454,
         "llmScore": 0.8
-      },
-      {
-        "id": 168,
-        "score": 0.7872,
-        "algoScore": 0.5161,
-        "llmScore": 0.8
-      },
-      {
-        "id": 93,
-        "score": 0.7613,
-        "algoScore": 0.3718,
-        "llmScore": 0.9
       }
     ],
     "241": [
       {
         "id": 338,
-        "score": 0.9717,
-        "algoScore": 0.5694,
+        "score": 0.9715,
+        "algoScore": 0.5693,
         "llmScore": 1
       },
       {
-        "id": 240,
-        "score": 0.8338,
-        "algoScore": 0.4501,
+        "id": 93,
+        "score": 0.9166,
+        "algoScore": 0.5771,
         "llmScore": 0.9
       },
       {
-        "id": 93,
-        "score": 0.7967,
-        "algoScore": 0.5771,
-        "llmScore": 0.7
+        "id": 222,
+        "score": 0.8748,
+        "algoScore": 0.6049,
+        "llmScore": 0.8
       },
       {
-        "id": 109,
-        "score": 0.7901,
-        "algoScore": 0.475,
+        "id": 249,
+        "score": 0.8734,
+        "algoScore": 0.6028,
         "llmScore": 0.8
       }
     ],
     "242": [
       {
-        "id": 185,
-        "score": 0.8171,
-        "algoScore": 0.3906,
-        "llmScore": 0.8
+        "id": 162,
+        "score": 0.94,
+        "algoScore": 0.4635,
+        "llmScore": 0.9
       },
       {
-        "id": 27,
+        "id": 185,
+        "score": 0.8771,
+        "algoScore": 0.3906,
+        "llmScore": 0.9
+      },
+      {
+        "id": 72,
         "score": 0.6,
         "algoScore": 0,
         "llmScore": 1
       },
       {
-        "id": 41,
-        "score": 0.54,
-        "algoScore": 0,
-        "llmScore": 0.9
-      },
-      {
-        "id": 72,
+        "id": 19,
         "score": 0.54,
         "algoScore": 0,
         "llmScore": 0.9
@@ -3520,22 +3520,22 @@
     ],
     "245": [
       {
-        "id": 182,
-        "score": 0.8806,
-        "algoScore": 0.5134,
+        "id": 208,
+        "score": 0.8885,
+        "algoScore": 0.5254,
         "llmScore": 0.9
       },
       {
-        "id": 208,
-        "score": 0.8285,
-        "algoScore": 0.5253,
+        "id": 182,
+        "score": 0.8206,
+        "algoScore": 0.5135,
         "llmScore": 0.8
       },
       {
-        "id": 109,
-        "score": 0.6917,
-        "algoScore": 0.5,
-        "llmScore": 0.6
+        "id": 240,
+        "score": 0.7352,
+        "algoScore": 0.3847,
+        "llmScore": 0.8
       },
       {
         "id": 154,
@@ -3558,9 +3558,9 @@
         "llmScore": 0.9
       },
       {
-        "id": 345,
-        "score": 0.7396,
-        "algoScore": 0.3731,
+        "id": 249,
+        "score": 0.711,
+        "algoScore": 0.3321,
         "llmScore": 0.8
       },
       {
@@ -3573,77 +3573,77 @@
     "249": [
       {
         "id": 93,
-        "score": 0.9534,
-        "algoScore": 0.6073,
+        "score": 0.9533,
+        "algoScore": 0.6071,
         "llmScore": 1
       },
       {
         "id": 338,
-        "score": 0.835,
+        "score": 0.895,
         "algoScore": 0.5069,
-        "llmScore": 0.9
+        "llmScore": 1
       },
       {
         "id": 222,
-        "score": 0.834,
-        "algoScore": 0.6083,
-        "llmScore": 0.8
+        "score": 0.8939,
+        "algoScore": 0.6081,
+        "llmScore": 0.9
       },
       {
-        "id": 182,
-        "score": 0.8331,
-        "algoScore": 0.5036,
-        "llmScore": 0.9
+        "id": 241,
+        "score": 0.8308,
+        "algoScore": 0.6028,
+        "llmScore": 0.8
       }
     ],
     "250": [
       {
-        "id": 182,
-        "score": 0.833,
-        "algoScore": 0.5034,
-        "llmScore": 0.9
-      },
-      {
-        "id": 109,
-        "score": 0.831,
-        "algoScore": 0.5,
-        "llmScore": 0.9
-      },
-      {
         "id": 348,
-        "score": 0.7815,
-        "algoScore": 0.518,
+        "score": 0.8415,
+        "algoScore": 0.5181,
+        "llmScore": 0.9
+      },
+      {
+        "id": 222,
+        "score": 0.8292,
+        "algoScore": 0.6,
         "llmScore": 0.8
       },
       {
-        "id": 93,
-        "score": 0.7694,
-        "algoScore": 0.6004,
-        "llmScore": 0.7
+        "id": 167,
+        "score": 0.8232,
+        "algoScore": 0.4866,
+        "llmScore": 0.9
+      },
+      {
+        "id": 154,
+        "score": 0.6,
+        "algoScore": 0,
+        "llmScore": 1
       }
     ],
     "251": [
       {
         "id": 284,
         "score": 1,
-        "algoScore": 0.95,
+        "algoScore": 0.9501,
         "llmScore": 1
       },
       {
         "id": 312,
         "score": 1,
-        "algoScore": 0.95,
+        "algoScore": 0.9501,
         "llmScore": 1
       },
       {
         "id": 264,
-        "score": 0.9991,
-        "algoScore": 0.9479,
+        "score": 0.9989,
+        "algoScore": 0.948,
         "llmScore": 1
       },
       {
         "id": 254,
-        "score": 0.8341,
+        "score": 0.8043,
         "algoScore": 0.6986,
         "llmScore": 0.9
       }
@@ -3652,24 +3652,24 @@
       {
         "id": 281,
         "score": 1,
-        "algoScore": 0.975,
+        "algoScore": 0.9751,
         "llmScore": 1
       },
       {
         "id": 316,
         "score": 1,
-        "algoScore": 0.975,
+        "algoScore": 0.9751,
         "llmScore": 1
       },
       {
         "id": 268,
-        "score": 0.999,
-        "algoScore": 0.9726,
+        "score": 0.9984,
+        "algoScore": 0.9727,
         "llmScore": 1
       },
       {
         "id": 251,
-        "score": 0.8866,
+        "score": 0.8154,
         "algoScore": 0.6986,
         "llmScore": 1
       }
@@ -3677,9 +3677,15 @@
     "257": [
       {
         "id": 349,
-        "score": 0.8853,
-        "algoScore": 0.3945,
+        "score": 0.8854,
+        "algoScore": 0.3946,
         "llmScore": 1
+      },
+      {
+        "id": 325,
+        "score": 0.7217,
+        "algoScore": 0.3342,
+        "llmScore": 0.8
       },
       {
         "id": 352,
@@ -3688,16 +3694,10 @@
         "llmScore": 1
       },
       {
-        "id": 358,
-        "score": 0.6,
-        "algoScore": 0,
-        "llmScore": 1
-      },
-      {
         "id": 166,
-        "score": 0.6,
+        "score": 0.54,
         "algoScore": 0,
-        "llmScore": 1
+        "llmScore": 0.9
       }
     ],
     "263": [
@@ -3708,46 +3708,46 @@
         "llmScore": 1
       },
       {
-        "id": 341,
-        "score": 0.6365,
-        "algoScore": 0.2396,
+        "id": 3,
+        "score": 0.7733,
+        "algoScore": 0.3572,
+        "llmScore": 0.9
+      },
+      {
+        "id": 16,
+        "score": 0.7086,
+        "algoScore": 0.35,
         "llmScore": 0.8
       },
       {
-        "id": 49,
-        "score": 0.6,
-        "algoScore": 0,
-        "llmScore": 1
-      },
-      {
-        "id": 257,
-        "score": 0.5921,
-        "algoScore": 0.2636,
-        "llmScore": 0.7
+        "id": 12,
+        "score": 0.6596,
+        "algoScore": 0.275,
+        "llmScore": 0.8
       }
     ],
     "264": [
       {
-        "id": 251,
-        "score": 0.9905,
-        "algoScore": 0.9479,
+        "id": 284,
+        "score": 1,
+        "algoScore": 0.9711,
         "llmScore": 1
       },
       {
-        "id": 284,
-        "score": 0.94,
-        "algoScore": 0.971,
-        "llmScore": 0.9
+        "id": 312,
+        "score": 1,
+        "algoScore": 0.9711,
+        "llmScore": 1
       },
       {
-        "id": 312,
-        "score": 0.94,
-        "algoScore": 0.971,
-        "llmScore": 0.9
+        "id": 251,
+        "score": 0.9905,
+        "algoScore": 0.948,
+        "llmScore": 1
       },
       {
         "id": 268,
-        "score": 0.8987,
+        "score": 0.8986,
         "algoScore": 0.725,
         "llmScore": 1
       }
@@ -3756,149 +3756,143 @@
       {
         "id": 254,
         "score": 1,
-        "algoScore": 0.9726,
+        "algoScore": 0.9727,
         "llmScore": 1
       },
       {
         "id": 281,
-        "score": 0.9993,
-        "algoScore": 0.971,
+        "score": 0.9989,
+        "algoScore": 0.9711,
         "llmScore": 1
       },
       {
         "id": 316,
-        "score": 0.9993,
-        "algoScore": 0.971,
+        "score": 0.9989,
+        "algoScore": 0.9711,
         "llmScore": 1
       },
       {
-        "id": 273,
-        "score": 0.7434,
-        "algoScore": 0.4945,
-        "llmScore": 0.9
+        "id": 264,
+        "score": 0.8339,
+        "algoScore": 0.725,
+        "llmScore": 1
       }
     ],
     "273": [
       {
-        "id": 251,
-        "score": 0.8614,
-        "algoScore": 0.4933,
-        "llmScore": 0.9
-      },
-      {
-        "id": 104,
-        "score": 0.7744,
-        "algoScore": 0.4519,
-        "llmScore": 0.8
-      },
-      {
-        "id": 214,
-        "score": 0.6959,
-        "algoScore": 0.3313,
-        "llmScore": 0.8
-      },
-      {
-        "id": 73,
-        "score": 0.6,
-        "algoScore": 0,
+        "id": 319,
+        "score": 1,
+        "algoScore": 0.6139,
         "llmScore": 1
+      },
+      {
+        "id": 254,
+        "score": 0.9226,
+        "algoScore": 0.4952,
+        "llmScore": 1
+      },
+      {
+        "id": 251,
+        "score": 0.9215,
+        "algoScore": 0.4934,
+        "llmScore": 1
+      },
+      {
+        "id": 264,
+        "score": 0.8622,
+        "algoScore": 0.4946,
+        "llmScore": 0.9
       }
     ],
     "278": [
       {
         "id": 217,
-        "score": 0.6896,
+        "score": 0.7496,
         "algoScore": 0.1731,
-        "llmScore": 0.9
+        "llmScore": 1
       },
       {
         "id": 352,
-        "score": 0.6879,
-        "algoScore": 0.1711,
+        "score": 0.688,
+        "algoScore": 0.1712,
         "llmScore": 0.9
       },
       {
         "id": 16,
         "score": 0.6464,
-        "algoScore": 0.1925,
+        "algoScore": 0.1926,
         "llmScore": 0.8
       },
       {
-        "id": 325,
-        "score": 0.6,
-        "algoScore": 0,
-        "llmScore": 1
+        "id": 358,
+        "score": 0.6257,
+        "algoScore": 0.1685,
+        "llmScore": 0.8
       }
     ],
     "281": [
       {
         "id": 254,
         "score": 1,
-        "algoScore": 0.975,
+        "algoScore": 0.9751,
         "llmScore": 1
       },
       {
         "id": 316,
-        "score": 0.9993,
-        "algoScore": 0.9734,
+        "score": 0.9989,
+        "algoScore": 0.9735,
         "llmScore": 1
       },
       {
         "id": 268,
-        "score": 0.9984,
-        "algoScore": 0.971,
+        "score": 0.9973,
+        "algoScore": 0.9711,
         "llmScore": 1
       },
       {
-        "id": 273,
-        "score": 0.743,
-        "algoScore": 0.4948,
-        "llmScore": 0.9
+        "id": 284,
+        "score": 0.833,
+        "algoScore": 0.725,
+        "llmScore": 1
       }
     ],
     "284": [
       {
         "id": 312,
-        "score": 0.94,
-        "algoScore": 0.9734,
-        "llmScore": 0.9
+        "score": 1,
+        "algoScore": 0.9735,
+        "llmScore": 1
       },
       {
         "id": 264,
-        "score": 0.939,
-        "algoScore": 0.971,
-        "llmScore": 0.9
+        "score": 0.999,
+        "algoScore": 0.9711,
+        "llmScore": 1
       },
       {
         "id": 251,
-        "score": 0.9304,
-        "algoScore": 0.95,
-        "llmScore": 0.9
+        "score": 0.9904,
+        "algoScore": 0.9501,
+        "llmScore": 1
       },
       {
         "id": 281,
-        "score": 0.8979,
+        "score": 0.8379,
         "algoScore": 0.725,
-        "llmScore": 1
+        "llmScore": 0.9
       }
     ],
     "302": [
       {
-        "id": 106,
-        "score": 0.8749,
-        "algoScore": 0.317,
-        "llmScore": 0.9
-      },
-      {
-        "id": 107,
-        "score": 0.8718,
-        "algoScore": 0.314,
-        "llmScore": 0.9
-      },
-      {
         "id": 341,
-        "score": 0.8259,
+        "score": 0.826,
         "algoScore": 0.3274,
+        "llmScore": 0.8
+      },
+      {
+        "id": 106,
+        "score": 0.8151,
+        "algoScore": 0.3171,
         "llmScore": 0.8
       },
       {
@@ -3906,6 +3900,12 @@
         "score": 0.6,
         "algoScore": 0,
         "llmScore": 1
+      },
+      {
+        "id": 238,
+        "score": 0.54,
+        "algoScore": 0,
+        "llmScore": 0.9
       }
     ],
     "303": [
@@ -3916,57 +3916,51 @@
         "llmScore": 0.9
       },
       {
-        "id": 249,
-        "score": 0.8488,
-        "algoScore": 0.6006,
-        "llmScore": 0.9
-      },
-      {
         "id": 342,
         "score": 0.8394,
-        "algoScore": 0.4656,
+        "algoScore": 0.4655,
         "llmScore": 1
       },
       {
-        "id": 182,
-        "score": 0.7371,
-        "algoScore": 0.5,
+        "id": 249,
+        "score": 0.7888,
+        "algoScore": 0.6006,
+        "llmScore": 0.8
+      },
+      {
+        "id": 338,
+        "score": 0.7382,
+        "algoScore": 0.5022,
         "llmScore": 0.8
       }
     ],
     "306": [
       {
         "id": 73,
-        "score": 0.9922,
-        "algoScore": 0.5303,
+        "score": 0.9953,
+        "algoScore": 0.5302,
         "llmScore": 1
       },
       {
         "id": 103,
         "score": 0.94,
-        "algoScore": 0.5366,
+        "algoScore": 0.5365,
         "llmScore": 0.9
       },
       {
         "id": 161,
-        "score": 0.8522,
-        "algoScore": 0.5141,
+        "score": 0.8632,
+        "algoScore": 0.514,
         "llmScore": 0.8
       },
       {
-        "id": 74,
-        "score": 0.66,
-        "algoScore": 0.3108,
-        "llmScore": 0.9
+        "id": 20,
+        "score": 0.7614,
+        "algoScore": 0.3775,
+        "llmScore": 0.8
       }
     ],
     "307": [
-      {
-        "id": 308,
-        "score": 1,
-        "algoScore": 0.85,
-        "llmScore": 1
-      },
       {
         "id": 309,
         "score": 1,
@@ -3974,41 +3968,47 @@
         "llmScore": 1
       },
       {
-        "id": 369,
-        "score": 0.9191,
-        "algoScore": 0.8113,
-        "llmScore": 0.9
+        "id": 308,
+        "score": 0.88,
+        "algoScore": 0.85,
+        "llmScore": 0.8
       },
       {
-        "id": 370,
-        "score": 0.9191,
-        "algoScore": 0.8113,
+        "id": 369,
+        "score": 0.8018,
+        "algoScore": 0.8114,
+        "llmScore": 0.7
+      },
+      {
+        "id": 340,
+        "score": 0.8001,
+        "algoScore": 0.5527,
         "llmScore": 0.9
       }
     ],
     "308": [
       {
         "id": 307,
-        "score": 1,
+        "score": 0.88,
         "algoScore": 0.85,
-        "llmScore": 1
+        "llmScore": 0.8
       },
       {
         "id": 309,
-        "score": 1,
+        "score": 0.88,
         "algoScore": 0.85,
-        "llmScore": 1
+        "llmScore": 0.8
+      },
+      {
+        "id": 369,
+        "score": 0.8618,
+        "algoScore": 0.8114,
+        "llmScore": 0.8
       },
       {
         "id": 340,
-        "score": 0.86,
-        "algoScore": 0.5525,
-        "llmScore": 1
-      },
-      {
-        "id": 194,
-        "score": 0.54,
-        "algoScore": 0,
+        "score": 0.8001,
+        "algoScore": 0.5527,
         "llmScore": 0.9
       }
     ],
@@ -4021,71 +4021,71 @@
       },
       {
         "id": 308,
-        "score": 1,
+        "score": 0.88,
         "algoScore": 0.85,
-        "llmScore": 1
-      },
-      {
-        "id": 369,
-        "score": 0.9218,
-        "algoScore": 0.8113,
-        "llmScore": 0.9
+        "llmScore": 0.8
       },
       {
         "id": 340,
-        "score": 0.86,
-        "algoScore": 0.5525,
+        "score": 0.7401,
+        "algoScore": 0.5527,
+        "llmScore": 0.8
+      },
+      {
+        "id": 213,
+        "score": 0.6,
+        "algoScore": 0,
         "llmScore": 1
       }
     ],
     "312": [
       {
         "id": 284,
-        "score": 0.94,
-        "algoScore": 0.9734,
-        "llmScore": 0.9
+        "score": 1,
+        "algoScore": 0.9735,
+        "llmScore": 1
       },
       {
         "id": 264,
-        "score": 0.939,
-        "algoScore": 0.971,
-        "llmScore": 0.9
+        "score": 0.9988,
+        "algoScore": 0.9711,
+        "llmScore": 1
       },
       {
         "id": 251,
-        "score": 0.9304,
-        "algoScore": 0.95,
-        "llmScore": 0.9
+        "score": 0.9878,
+        "algoScore": 0.9501,
+        "llmScore": 1
       },
       {
         "id": 316,
-        "score": 0.8979,
+        "score": 0.81,
         "algoScore": 0.725,
-        "llmScore": 1
+        "llmScore": 0.9
       }
     ],
     "316": [
       {
         "id": 254,
         "score": 0.94,
-        "algoScore": 0.975,
+        "algoScore": 0.9751,
         "llmScore": 0.9
       },
       {
         "id": 281,
-        "score": 0.9393,
-        "algoScore": 0.9734,
+        "score": 0.9389,
+        "algoScore": 0.9735,
         "llmScore": 0.9
       },
       {
         "id": 268,
-        "score": 0.9384,
-        "algoScore": 0.971,
+        "score": 0.9373,
+        "algoScore": 0.9711,
         "llmScore": 0.9
       },
       {
         "id": 312,
-        "score": 0.8974,
+        "score": 0.833,
         "algoScore": 0.725,
         "llmScore": 1
       }
@@ -4098,74 +4098,74 @@
         "llmScore": 1
       },
       {
+        "id": 254,
+        "score": 0.8461,
+        "algoScore": 0.4699,
+        "llmScore": 0.9
+      },
+      {
         "id": 185,
-        "score": 0.7568,
-        "algoScore": 0.3327,
+        "score": 0.7569,
+        "algoScore": 0.3329,
         "llmScore": 0.9
       },
       {
         "id": 251,
-        "score": 0.7423,
-        "algoScore": 0.3105,
+        "score": 0.7424,
+        "algoScore": 0.3106,
         "llmScore": 0.9
-      },
-      {
-        "id": 213,
-        "score": 0.6175,
-        "algoScore": 0.3031,
-        "llmScore": 0.7
       }
     ],
     "322": [
       {
-        "id": 341,
-        "score": 0.6564,
-        "algoScore": 0.1839,
-        "llmScore": 0.7
+        "id": 238,
+        "score": 0.9367,
+        "algoScore": 0.3086,
+        "llmScore": 0.9
       },
       {
-        "id": 36,
-        "score": 0.6,
-        "algoScore": 0,
-        "llmScore": 1
-      },
-      {
-        "id": 39,
+        "id": 2,
         "score": 0.6,
         "algoScore": 0,
         "llmScore": 1
       },
       {
         "id": 67,
-        "score": 0.54,
+        "score": 0.6,
         "algoScore": 0,
-        "llmScore": 0.9
+        "llmScore": 1
+      },
+      {
+        "id": 366,
+        "score": 0.6,
+        "algoScore": 0,
+        "llmScore": 1
       }
     ],
     "325": [
       {
         "id": 349,
-        "score": 0.9932,
-        "algoScore": 0.5186,
+        "score": 0.9949,
+        "algoScore": 0.5187,
         "llmScore": 1
       },
       {
         "id": 86,
-        "score": 0.9299,
-        "algoScore": 0.5142,
-        "llmScore": 0.9
-      },
-      {
-        "id": 75,
-        "score": 0.9219,
-        "algoScore": 0.5037,
+        "score": 0.9316,
+        "algoScore": 0.5144,
         "llmScore": 0.9
       },
       {
         "id": 166,
-        "score": 0.8657,
-        "algoScore": 0.5087,
-        "llmScore": 0.8
+        "score": 0.9274,
+        "algoScore": 0.5088,
+        "llmScore": 0.9
+      },
+      {
+        "id": 75,
+        "score": 0.9235,
+        "algoScore": 0.5038,
+        "llmScore": 0.9
       }
     ],
     "336": [
@@ -4177,46 +4177,46 @@
       },
       {
         "id": 73,
-        "score": 0.7621,
-        "algoScore": 0.2629,
+        "score": 0.8221,
+        "algoScore": 0.263,
+        "llmScore": 1
+      },
+      {
+        "id": 306,
+        "score": 0.7607,
+        "algoScore": 0.2613,
         "llmScore": 0.9
       },
       {
-        "id": 185,
-        "score": 0.7422,
-        "algoScore": 0.3815,
-        "llmScore": 0.7
-      },
-      {
         "id": 161,
-        "score": 0.6961,
-        "algoScore": 0.2559,
-        "llmScore": 0.8
+        "score": 0.7561,
+        "algoScore": 0.2558,
+        "llmScore": 0.9
       }
     ],
     "338": [
       {
         "id": 339,
-        "score": 0.9429,
+        "score": 0.8178,
         "algoScore": 0.575,
         "llmScore": 1
       },
       {
-        "id": 93,
-        "score": 0.8445,
-        "algoScore": 0.5106,
+        "id": 241,
+        "score": 0.747,
+        "algoScore": 0.5693,
         "llmScore": 0.9
       },
       {
-        "id": 109,
-        "score": 0.72,
-        "algoScore": 0.5031,
-        "llmScore": 0.7
+        "id": 222,
+        "score": 0.6495,
+        "algoScore": 0.5181,
+        "llmScore": 0.9
       },
       {
-        "id": 22,
-        "score": 0.54,
-        "algoScore": 0,
+        "id": 93,
+        "score": 0.6353,
+        "algoScore": 0.5106,
         "llmScore": 0.9
       }
     ],
@@ -4229,56 +4229,50 @@
       },
       {
         "id": 247,
-        "score": 0.8352,
+        "score": 0.8952,
         "algoScore": 0.5106,
-        "llmScore": 0.8
+        "llmScore": 0.9
       },
       {
         "id": 241,
-        "score": 0.7022,
-        "algoScore": 0.3194,
-        "llmScore": 0.8
+        "score": 0.7621,
+        "algoScore": 0.3193,
+        "llmScore": 0.9
       },
       {
         "id": 240,
-        "score": 0.7011,
+        "score": 0.761,
         "algoScore": 0.3178,
-        "llmScore": 0.8
+        "llmScore": 0.9
       }
     ],
     "340": [
       {
         "id": 309,
-        "score": 1,
-        "algoScore": 0.5525,
+        "score": 0.88,
+        "algoScore": 0.5527,
+        "llmScore": 0.8
+      },
+      {
+        "id": 60,
+        "score": 0.6,
+        "algoScore": 0,
+        "llmScore": 1
+      },
+      {
+        "id": 80,
+        "score": 0.6,
+        "algoScore": 0,
         "llmScore": 1
       },
       {
         "id": 185,
-        "score": 0.6308,
-        "algoScore": 0.1254,
-        "llmScore": 0.9
-      },
-      {
-        "id": 273,
-        "score": 0.54,
-        "algoScore": 0,
-        "llmScore": 0.9
-      },
-      {
-        "id": 60,
-        "score": 0.48,
-        "algoScore": 0,
+        "score": 0.5709,
+        "algoScore": 0.1255,
         "llmScore": 0.8
       }
     ],
     "341": [
-      {
-        "id": 3,
-        "score": 0.9388,
-        "algoScore": 0.3274,
-        "llmScore": 0.9
-      },
       {
         "id": 302,
         "score": 0.9387,
@@ -4286,94 +4280,100 @@
         "llmScore": 0.9
       },
       {
-        "id": 278,
-        "score": 0.709,
-        "algoScore": 0.2372,
-        "llmScore": 0.7
-      },
-      {
-        "id": 106,
+        "id": 91,
         "score": 0.6,
         "algoScore": 0,
         "llmScore": 1
+      },
+      {
+        "id": 238,
+        "score": 0.54,
+        "algoScore": 0,
+        "llmScore": 0.9
+      },
+      {
+        "id": 194,
+        "score": 0.54,
+        "algoScore": 0,
+        "llmScore": 0.9
       }
     ],
     "342": [
       {
+        "id": 303,
+        "score": 0.9635,
+        "algoScore": 0.4655,
+        "llmScore": 1
+      },
+      {
+        "id": 361,
+        "score": 0.94,
+        "algoScore": 0.5123,
+        "llmScore": 0.9
+      },
+      {
         "id": 345,
-        "score": 0.9124,
+        "score": 0.9123,
         "algoScore": 0.4,
         "llmScore": 1
       },
       {
-        "id": 303,
-        "score": 0.9036,
-        "algoScore": 0.4656,
-        "llmScore": 0.9
-      },
-      {
         "id": 222,
-        "score": 0.8441,
-        "algoScore": 0.4663,
-        "llmScore": 0.8
-      },
-      {
-        "id": 109,
-        "score": 0.8236,
-        "algoScore": 0.3631,
+        "score": 0.9038,
+        "algoScore": 0.4659,
         "llmScore": 0.9
       }
     ],
     "345": [
       {
+        "id": 339,
+        "score": 0.9371,
+        "algoScore": 0.4964,
+        "llmScore": 0.9
+      },
+      {
         "id": 342,
-        "score": 0.9224,
+        "score": 0.92,
         "algoScore": 0.4,
         "llmScore": 1
       },
       {
-        "id": 87,
-        "score": 0.8461,
-        "algoScore": 0.4542,
-        "llmScore": 0.8
-      },
-      {
-        "id": 339,
-        "score": 0.82,
-        "algoScore": 0.4963,
-        "llmScore": 0.7
-      },
-      {
         "id": 247,
-        "score": 0.7207,
-        "algoScore": 0.3731,
-        "llmScore": 0.7
+        "score": 0.8384,
+        "algoScore": 0.373,
+        "llmScore": 0.9
+      },
+      {
+        "id": 22,
+        "score": 0.6774,
+        "algoScore": 0.2467,
+        "llmScore": 0.8
       }
     ],
     "348": [
       {
         "id": 338,
         "score": 0.94,
-        "algoScore": 0.6707,
+        "algoScore": 0.6708,
         "llmScore": 0.9
       },
       {
-        "id": 93,
-        "score": 0.9106,
-        "algoScore": 0.5208,
+        "id": 222,
+        "score": 0.9167,
+        "algoScore": 0.5311,
         "llmScore": 1
       },
       {
-        "id": 182,
-        "score": 0.8452,
-        "algoScore": 0.6124,
-        "llmScore": 0.8
+        "id": 109,
+        "score": 0.9133,
+        "algoScore": 0.5255,
+        "llmScore": 1
       },
       {
-        "id": 372,
-        "score": 0.8124,
-        "algoScore": 0.5574,
-        "llmScore": 0.8
+        "id": 240,
+        "score": 0.8881,
+        "algoScore": 0.4831,
+        "llmScore": 1
       }
     ],
     "349": [
@@ -4385,20 +4385,20 @@
       },
       {
         "id": 166,
-        "score": 0.8222,
-        "algoScore": 0.5115,
-        "llmScore": 0.9
+        "score": 0.8823,
+        "algoScore": 0.5116,
+        "llmScore": 1
       },
       {
         "id": 325,
-        "score": 0.7661,
-        "algoScore": 0.5186,
-        "llmScore": 0.8
+        "score": 0.8262,
+        "algoScore": 0.5187,
+        "llmScore": 0.9
       },
       {
         "id": 86,
         "score": 0.7606,
-        "algoScore": 0.5086,
+        "algoScore": 0.5087,
         "llmScore": 0.8
       }
     ],
@@ -4411,8 +4411,8 @@
       },
       {
         "id": 358,
-        "score": 0.8222,
-        "algoScore": 0.5115,
+        "score": 0.8223,
+        "algoScore": 0.5116,
         "llmScore": 0.9
       },
       {
@@ -4423,9 +4423,9 @@
       },
       {
         "id": 257,
-        "score": 0.6508,
-        "algoScore": 0.3095,
-        "llmScore": 0.8
+        "score": 0.7108,
+        "algoScore": 0.3096,
+        "llmScore": 0.9
       }
     ],
     "353": [
@@ -4436,20 +4436,20 @@
         "llmScore": 1
       },
       {
-        "id": 349,
-        "score": 0.8742,
-        "algoScore": 0.6057,
+        "id": 366,
+        "score": 0.8182,
+        "algoScore": 0.5043,
         "llmScore": 0.9
       },
       {
-        "id": 166,
-        "score": 0.8205,
-        "algoScore": 0.5084,
-        "llmScore": 0.9
+        "id": 349,
+        "score": 0.8142,
+        "algoScore": 0.6057,
+        "llmScore": 0.8
       },
       {
         "id": 7,
-        "score": 0.763,
+        "score": 0.7631,
         "algoScore": 0.513,
         "llmScore": 0.8
       }
@@ -4462,48 +4462,48 @@
         "llmScore": 1
       },
       {
-        "id": 358,
-        "score": 0.7605,
-        "algoScore": 0.5084,
+        "id": 352,
+        "score": 0.7708,
+        "algoScore": 0.6057,
         "llmScore": 0.8
       },
       {
-        "id": 352,
-        "score": 0.7542,
-        "algoScore": 0.6057,
-        "llmScore": 0.7
+        "id": 367,
+        "score": 0.7378,
+        "algoScore": 0.5043,
+        "llmScore": 0.9
       },
       {
-        "id": 368,
-        "score": 0.7124,
-        "algoScore": 0.3125,
-        "llmScore": 0.9
+        "id": 358,
+        "score": 0.6817,
+        "algoScore": 0.5084,
+        "llmScore": 0.8
       }
     ],
     "357": [
       {
         "id": 257,
-        "score": 0.9666,
+        "score": 0.8466,
         "algoScore": 0.5513,
-        "llmScore": 1
+        "llmScore": 0.8
       },
       {
         "id": 325,
-        "score": 0.7997,
-        "algoScore": 0.3905,
-        "llmScore": 0.9
+        "score": 0.7397,
+        "algoScore": 0.3906,
+        "llmScore": 0.8
       },
       {
-        "id": 166,
+        "id": 10,
+        "score": 0.6,
+        "algoScore": 0,
+        "llmScore": 1
+      },
+      {
+        "id": 57,
         "score": 0.54,
         "algoScore": 0,
         "llmScore": 0.9
-      },
-      {
-        "id": 349,
-        "score": 0.48,
-        "algoScore": 0,
-        "llmScore": 0.8
       }
     ],
     "358": [
@@ -4515,15 +4515,15 @@
       },
       {
         "id": 352,
-        "score": 0.8746,
-        "algoScore": 0.5115,
-        "llmScore": 0.9
+        "score": 0.9346,
+        "algoScore": 0.5116,
+        "llmScore": 1
       },
       {
-        "id": 177,
-        "score": 0.6424,
-        "algoScore": 0.34,
-        "llmScore": 0.7
+        "id": 217,
+        "score": 0.8143,
+        "algoScore": 0.5111,
+        "llmScore": 0.8
       },
       {
         "id": 349,
@@ -4540,20 +4540,20 @@
         "llmScore": 0.9
       },
       {
-        "id": 237,
-        "score": 0.8678,
-        "algoScore": 0.3624,
-        "llmScore": 1
+        "id": 342,
+        "score": 0.8317,
+        "algoScore": 0.5123,
+        "llmScore": 0.8
       },
       {
-        "id": 109,
-        "score": 0.8586,
+        "id": 240,
+        "score": 0.6828,
         "algoScore": 0.35,
         "llmScore": 1
       },
       {
         "id": 222,
-        "score": 0.8586,
+        "score": 0.6828,
         "algoScore": 0.35,
         "llmScore": 1
       }
@@ -4573,9 +4573,9 @@
       },
       {
         "id": 154,
-        "score": 0.7341,
+        "score": 0.7941,
         "algoScore": 0.2841,
-        "llmScore": 0.7
+        "llmScore": 0.8
       },
       {
         "id": 61,
@@ -4587,27 +4587,27 @@
     "365": [
       {
         "id": 20,
-        "score": 0.9604,
-        "algoScore": 0.4663,
-        "llmScore": 1
-      },
-      {
-        "id": 178,
-        "score": 0.88,
-        "algoScore": 0.5176,
-        "llmScore": 0.8
-      },
-      {
-        "id": 74,
-        "score": 0.8729,
-        "algoScore": 0.5084,
+        "score": 0.8404,
+        "algoScore": 0.4662,
         "llmScore": 0.8
       },
       {
         "id": 73,
-        "score": 0.7818,
+        "score": 0.7219,
         "algoScore": 0.3129,
-        "llmScore": 0.9
+        "llmScore": 0.8
+      },
+      {
+        "id": 306,
+        "score": 0.6577,
+        "algoScore": 0.3074,
+        "llmScore": 0.7
+      },
+      {
+        "id": 191,
+        "score": 0.6564,
+        "algoScore": 0.3058,
+        "llmScore": 0.7
       }
     ],
     "366": [
@@ -4618,22 +4618,22 @@
         "llmScore": 1
       },
       {
+        "id": 113,
+        "score": 0.7622,
+        "algoScore": 0.5115,
+        "llmScore": 0.8
+      },
+      {
         "id": 2,
         "score": 0.7067,
         "algoScore": 0.3022,
         "llmScore": 0.9
       },
       {
-        "id": 51,
+        "id": 67,
         "score": 0.54,
         "algoScore": 0,
         "llmScore": 0.9
-      },
-      {
-        "id": 53,
-        "score": 0.48,
-        "algoScore": 0,
-        "llmScore": 0.8
       }
     ],
     "367": [
@@ -4644,19 +4644,19 @@
         "llmScore": 1
       },
       {
-        "id": 212,
-        "score": 0.6981,
-        "algoScore": 0.5041,
-        "llmScore": 0.7
-      },
-      {
-        "id": 39,
+        "id": 2,
         "score": 0.54,
         "algoScore": 0,
         "llmScore": 0.9
       },
       {
-        "id": 51,
+        "id": 67,
+        "score": 0.54,
+        "algoScore": 0,
+        "llmScore": 0.9
+      },
+      {
+        "id": 12,
         "score": 0.54,
         "algoScore": 0,
         "llmScore": 0.9
@@ -4664,21 +4664,15 @@
     ],
     "368": [
       {
-        "id": 356,
-        "score": 0.94,
-        "algoScore": 0.3125,
-        "llmScore": 0.9
-      },
-      {
         "id": 353,
         "score": 0.876,
         "algoScore": 0.2625,
         "llmScore": 0.9
       },
       {
-        "id": 16,
-        "score": 0.7674,
-        "algoScore": 0.2245,
+        "id": 349,
+        "score": 0.8074,
+        "algoScore": 0.2558,
         "llmScore": 0.8
       },
       {
@@ -4686,55 +4680,61 @@
         "score": 0.6,
         "algoScore": 0,
         "llmScore": 1
+      },
+      {
+        "id": 7,
+        "score": 0.54,
+        "algoScore": 0,
+        "llmScore": 0.9
       }
     ],
     "369": [
       {
         "id": 307,
-        "score": 0.9818,
-        "algoScore": 0.8113,
-        "llmScore": 1
+        "score": 0.9192,
+        "algoScore": 0.8114,
+        "llmScore": 0.9
       },
       {
         "id": 308,
-        "score": 0.9818,
-        "algoScore": 0.8113,
-        "llmScore": 1
+        "score": 0.9192,
+        "algoScore": 0.8114,
+        "llmScore": 0.9
       },
       {
         "id": 309,
-        "score": 0.9818,
-        "algoScore": 0.8113,
-        "llmScore": 1
+        "score": 0.9192,
+        "algoScore": 0.8114,
+        "llmScore": 0.9
       },
       {
-        "id": 340,
-        "score": 0.7957,
-        "algoScore": 0.5433,
-        "llmScore": 0.9
+        "id": 370,
+        "score": 0.88,
+        "algoScore": 0.85,
+        "llmScore": 0.8
       }
     ],
     "370": [
       {
         "id": 371,
-        "score": 1,
+        "score": 0.82,
         "algoScore": 0.85,
-        "llmScore": 1
-      },
-      {
-        "id": 309,
-        "score": 0.9818,
-        "algoScore": 0.8113,
-        "llmScore": 1
-      },
-      {
-        "id": 340,
-        "score": 0.8557,
-        "algoScore": 0.5433,
-        "llmScore": 1
+        "llmScore": 0.7
       },
       {
         "id": 197,
+        "score": 0.6,
+        "algoScore": 0,
+        "llmScore": 1
+      },
+      {
+        "id": 245,
+        "score": 0.54,
+        "algoScore": 0,
+        "llmScore": 0.9
+      },
+      {
+        "id": 154,
         "score": 0.54,
         "algoScore": 0,
         "llmScore": 0.9
@@ -4742,28 +4742,28 @@
     ],
     "371": [
       {
-        "id": 369,
-        "score": 1,
-        "algoScore": 0.85,
-        "llmScore": 1
-      },
-      {
         "id": 370,
-        "score": 1,
+        "score": 0.94,
         "algoScore": 0.85,
-        "llmScore": 1
+        "llmScore": 0.9
       },
       {
         "id": 307,
-        "score": 0.9792,
-        "algoScore": 0.8113,
-        "llmScore": 1
+        "score": 0.9218,
+        "algoScore": 0.8114,
+        "llmScore": 0.9
       },
       {
         "id": 308,
-        "score": 0.9792,
-        "algoScore": 0.8113,
-        "llmScore": 1
+        "score": 0.9218,
+        "algoScore": 0.8114,
+        "llmScore": 0.9
+      },
+      {
+        "id": 309,
+        "score": 0.9218,
+        "algoScore": 0.8114,
+        "llmScore": 0.9
       }
     ],
     "372": [
@@ -4774,22 +4774,22 @@
         "llmScore": 1
       },
       {
+        "id": 374,
+        "score": 0.9261,
+        "algoScore": 0.7764,
+        "llmScore": 0.9
+      },
+      {
+        "id": 375,
+        "score": 0.9206,
+        "algoScore": 0.7655,
+        "llmScore": 0.9
+      },
+      {
         "id": 348,
-        "score": 0.7571,
+        "score": 0.8172,
         "algoScore": 0.5574,
-        "llmScore": 0.8
-      },
-      {
-        "id": 93,
-        "score": 0.6607,
-        "algoScore": 0.3634,
-        "llmScore": 0.8
-      },
-      {
-        "id": 338,
-        "score": 0.649,
-        "algoScore": 0.4605,
-        "llmScore": 0.7
+        "llmScore": 0.9
       }
     ],
     "373": [
@@ -4802,19 +4802,19 @@
       {
         "id": 374,
         "score": 0.9271,
-        "algoScore": 0.7784,
+        "algoScore": 0.7785,
         "llmScore": 0.9
       },
       {
-        "id": 375,
-        "score": 0.9216,
-        "algoScore": 0.7674,
-        "llmScore": 0.9
+        "id": 348,
+        "score": 0.7578,
+        "algoScore": 0.5586,
+        "llmScore": 0.8
       },
       {
-        "id": 93,
-        "score": 0.6592,
-        "algoScore": 0.3604,
+        "id": 338,
+        "score": 0.709,
+        "algoScore": 0.4606,
         "llmScore": 0.8
       }
     ],
@@ -4822,13 +4822,13 @@
       {
         "id": 375,
         "score": 1,
-        "algoScore": 0.7919,
+        "algoScore": 0.792,
         "llmScore": 1
       },
       {
         "id": 373,
         "score": 0.9932,
-        "algoScore": 0.7784,
+        "algoScore": 0.7785,
         "llmScore": 1
       },
       {
@@ -4839,64 +4839,70 @@
       },
       {
         "id": 348,
-        "score": 0.8835,
-        "algoScore": 0.5612,
-        "llmScore": 1
+        "score": 0.8235,
+        "algoScore": 0.5613,
+        "llmScore": 0.9
       }
     ],
     "375": [
       {
         "id": 374,
-        "score": 0.88,
-        "algoScore": 0.7919,
-        "llmScore": 0.8
+        "score": 1,
+        "algoScore": 0.792,
+        "llmScore": 1
       },
       {
         "id": 373,
-        "score": 0.8676,
+        "score": 0.9876,
         "algoScore": 0.7674,
-        "llmScore": 0.8
+        "llmScore": 1
       },
       {
-        "id": 182,
-        "score": 0.7695,
-        "algoScore": 0.4544,
-        "llmScore": 0.9
+        "id": 372,
+        "score": 0.9866,
+        "algoScore": 0.7655,
+        "llmScore": 1
       },
       {
-        "id": 208,
-        "score": 0.7673,
-        "algoScore": 0.45,
+        "id": 348,
+        "score": 0.82,
+        "algoScore": 0.5544,
         "llmScore": 0.9
       }
     ],
     "376": [
       {
-        "id": 182,
+        "id": 223,
+        "score": 0.8477,
+        "algoScore": 0.3716,
+        "llmScore": 1
+      },
+      {
+        "id": 208,
         "score": 0.78,
         "algoScore": 0.45,
         "llmScore": 0.8
       },
       {
-        "id": 223,
-        "score": 0.7277,
-        "algoScore": 0.3715,
-        "llmScore": 0.8
-      },
-      {
-        "id": 208,
+        "id": 216,
         "score": 0.72,
         "algoScore": 0.45,
         "llmScore": 0.7
       },
       {
-        "id": 109,
+        "id": 222,
         "score": 0.6533,
         "algoScore": 0.35,
         "llmScore": 0.7
       }
     ],
     "377": [
+      {
+        "id": 378,
+        "score": 0.94,
+        "algoScore": 0.6084,
+        "llmScore": 0.9
+      },
       {
         "id": 114,
         "score": 0.9123,
@@ -4910,42 +4916,36 @@
         "llmScore": 1
       },
       {
-        "id": 378,
-        "score": 0.82,
-        "algoScore": 0.6084,
-        "llmScore": 0.7
-      },
-      {
         "id": 3,
-        "score": 0.6981,
-        "algoScore": 0.2405,
-        "llmScore": 0.9
+        "score": 0.7582,
+        "algoScore": 0.2406,
+        "llmScore": 1
       }
     ],
     "378": [
       {
-        "id": 3,
-        "score": 0.7536,
-        "algoScore": 0.2336,
+        "id": 257,
+        "score": 0.7542,
+        "algoScore": 0.2345,
         "llmScore": 1
       },
       {
-        "id": 257,
-        "score": 0.6942,
-        "algoScore": 0.2345,
-        "llmScore": 0.9
+        "id": 16,
+        "score": 0.7514,
+        "algoScore": 0.2302,
+        "llmScore": 1
       },
       {
-        "id": 16,
-        "score": 0.6913,
-        "algoScore": 0.2302,
+        "id": 3,
+        "score": 0.6936,
+        "algoScore": 0.2336,
         "llmScore": 0.9
       },
       {
         "id": 218,
-        "score": 0.5706,
-        "algoScore": 0.229,
-        "llmScore": 0.7
+        "score": 0.6906,
+        "algoScore": 0.2291,
+        "llmScore": 0.9
       }
     ],
     "380": [
@@ -4956,22 +4956,22 @@
         "llmScore": 1
       },
       {
-        "id": 60,
-        "score": 0.6492,
-        "algoScore": 0.1775,
-        "llmScore": 0.9
+        "id": 80,
+        "score": 0.751,
+        "algoScore": 0.2454,
+        "llmScore": 1
       },
       {
-        "id": 80,
-        "score": 0.631,
-        "algoScore": 0.2454,
-        "llmScore": 0.8
+        "id": 60,
+        "score": 0.7092,
+        "algoScore": 0.1775,
+        "llmScore": 1
       },
       {
         "id": 71,
-        "score": 0.5833,
+        "score": 0.6433,
         "algoScore": 0.1679,
-        "llmScore": 0.8
+        "llmScore": 0.9
       }
     ],
     "381": [
@@ -4983,21 +4983,21 @@
       },
       {
         "id": 71,
-        "score": 0.5833,
+        "score": 0.6433,
         "algoScore": 0.1679,
-        "llmScore": 0.8
-      },
-      {
-        "id": 80,
-        "score": 0.54,
-        "algoScore": 0,
         "llmScore": 0.9
       },
       {
-        "id": 54,
-        "score": 0.48,
+        "id": 80,
+        "score": 0.6,
         "algoScore": 0,
-        "llmScore": 0.8
+        "llmScore": 1
+      },
+      {
+        "id": 54,
+        "score": 0.54,
+        "algoScore": 0,
+        "llmScore": 0.9
       }
     ],
     "383": [
@@ -5008,19 +5008,71 @@
         "llmScore": 1
       },
       {
+        "id": 384,
+        "score": 0.8516,
+        "algoScore": 0.35,
+        "llmScore": 0.8
+      },
+      {
         "id": 114,
         "score": 0.6,
         "algoScore": 0,
         "llmScore": 1
       },
       {
-        "id": 46,
+        "id": 3,
         "score": 0.54,
         "algoScore": 0,
         "llmScore": 0.9
+      }
+    ],
+    "384": [
+      {
+        "id": 383,
+        "score": 0.88,
+        "algoScore": 0.35,
+        "llmScore": 1
       },
       {
         "id": 87,
+        "score": 0.84,
+        "algoScore": 0.45,
+        "llmScore": 0.8
+      },
+      {
+        "id": 247,
+        "score": 0.7,
+        "algoScore": 0.35,
+        "llmScore": 0.7
+      },
+      {
+        "id": 169,
+        "score": 0.67,
+        "algoScore": 0.1625,
+        "llmScore": 0.9
+      }
+    ],
+    "385": [
+      {
+        "id": 22,
+        "score": 0.82,
+        "algoScore": 0.3921,
+        "llmScore": 0.7
+      },
+      {
+        "id": 341,
+        "score": 0.6995,
+        "algoScore": 0.1563,
+        "llmScore": 0.9
+      },
+      {
+        "id": 23,
+        "score": 0.6,
+        "algoScore": 0,
+        "llmScore": 1
+      },
+      {
+        "id": 37,
         "score": 0.54,
         "algoScore": 0,
         "llmScore": 0.9
