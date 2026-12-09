@@ -117,10 +117,17 @@ async function listUserAddresses(): Promise<OscarUserAddress[]> {
   });
 
   if (!response.ok) {
-    throw new Error(`Failed to list user addresses: ${response.status}`);
+    const body = await response.text().catch(() => '');
+    throw new Error(
+      `Failed to list user addresses: ${response.status}${body ? ` ${body.slice(0, 200)}` : ''}`
+    );
   }
 
-  return unwrapAddressList(await response.json());
+  const rows = unwrapAddressList(await response.json());
+  if (rows.length === 0) {
+    console.warn('[user-address] Address book returned no rows for this user');
+  }
+  return rows;
 }
 
 /** Best shipping address from the user's Oscar address book, or null. */

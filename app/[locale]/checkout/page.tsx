@@ -661,22 +661,24 @@ function CheckoutContent() {
     : 0;
   const total = subtotal + shipping;
 
-  // Prefill shipping form from Oscar address book when starting fresh
+  // Prefill shipping form from Oscar address book when starting fresh.
+  // Do NOT mark the load as done until the fetch settles — otherwise React
+  // Strict Mode / dep churn cancels the in-flight request and never retries.
   useEffect(() => {
-    if (!authChecked || !isShippingRequired || shippingAddress || defaultAddressLoadedRef.current) {
-      return;
-    }
-    // Wait until basket/step logic has settled so we know shipping is required
+    if (!authChecked || !isShippingRequired || shippingAddress) return;
     if (!isBasketLoaded || !isStepDetermined) return;
     if (checkoutStep !== 'shipping') return;
+    if (defaultAddressLoadedRef.current) return;
 
     let cancelled = false;
-    defaultAddressLoadedRef.current = true;
 
     (async () => {
       const saved = await getDefaultShippingAddress();
-      if (cancelled || !saved) return;
-      setShippingAddress((current) => current ?? saved);
+      if (cancelled) return;
+      defaultAddressLoadedRef.current = true;
+      if (saved) {
+        setShippingAddress((current) => current ?? saved);
+      }
     })();
 
     return () => {
@@ -1020,6 +1022,11 @@ function CheckoutContent() {
               ) : checkoutStep === 'shipping' ? (
                 // Shipping form step
                 <ShippingForm
+                  key={
+                    shippingAddress
+                      ? `prefill-${shippingAddress.country}-${shippingAddress.line1}-${shippingAddress.postcode || ''}`
+                      : 'shipping-empty'
+                  }
                   onComplete={handleShippingComplete}
                   initialData={shippingAddress || undefined}
                   isReturningFromPayment={returnedFromPayment}
